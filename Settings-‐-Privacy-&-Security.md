@@ -71,6 +71,8 @@ Allows you to be found by more than just a friend code, which can be used to sen
 * Email
 * Phone Number
 
+These all are Default to Off. 
+
 ## Rich Presence
 Rich Presence is a feature that allows Concord Voice and third-party apps that connect with us to display your activity both inside of Concord Voice and other apps such as games. This adoption is based on the applications implementing rich presence features, but at a basic level, Concord Voice can potentially identify things like games and display them as your current activity to other users you want to see it.
 
