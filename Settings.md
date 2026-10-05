@@ -97,3 +97,78 @@ Default is Close [X]
 When you want to keep the client Window open but minimized and out of the way. 
 
 Default is Minimized [-]
+
+# Privacy & Security
+Privacy & Security holds many of the core functional features that manage how Concord Voice presents you to other users, and how accessible you want to make you, the user, to other users. 
+
+## Privacy 
+
+### Protect Concord windows from screen capture 
+This setting is used to let Windows or macOS (not available on Linux) to hide Concord Voice windows from screen capture capabilities. This is not always fool-proof, but provides a layer of protection to hide your client from accidentally being shared to other users by Concord Voice or other screen-sharing software. 
+
+Default is Off.
+
+### Who Can DM You
+This setting is used to determine who can send you direct messages. You can select:
+* No One - Direct Messages are virtually disabled for you, and no one can reach out to you directly. 
+* Friends - Anyone who you've friended on the client is able to send you messages.
+* Friends + Server - Anyone you've friended or users you share a mutual server with can send you messages. 
+* Everyone - Anyone and everyone who finds you as a user can send you a message. Even with this enabled, its still kinda difficult to reach out to you unless you make yourself more easily findable; see 'Search Visibility' below.
+
+Default is Friends + Server
+
+### Allow Friends-of-Friends
+This toggle allows you to, in addition to the setting above, also allow Second-Degree messages from Friends of Friends on your friends list. This is togglable only when the Friends and Friends + Server options are selected above. When No One is selected, it is force-toggled Off, and when Everyone is selected it is force-toggled on. 
+
+> Important Note: This also expands the visibility of your Rich Presence feature, if you have it enabled, to these users, specifically when it is set to Friends tier. See 'Rich Presence' below for more info. 
+
+Default is On.
+
+### Auto-Accept Friend Request from Codes
+By Default Friend Codes are the only way to send and receive friend requests, and the user who sends a friend code must manually accept all friend requests that come to them using that code. If users want to make the process more streamlined, they can choose to, by default, allow all friend codes sent to auto-accept any friend requests received via that code. 
+
+Default is Off. 
+
+### Who Can Send you Friend Requests
+In addition to controlling direct message access, you can control who is allowed to send you Friend Requests, even if the sender has a Friend Code. This prevents the accidental leak of a Friend Code you shared from being used outside your intended audience. 
+
+* No One - No one can send you friend requests, which effectively disables your ability to add new friends.
+* Mutual Servers - Anyone part of a mutual server can send you a friend request.
+* Everyone - Anyone with your friend code can send you a friend request.
+
+Default is Mutual Servers
+
+### Require Authentication before purging
+When you attempt to purge messages using the Purge feature in Direct Messages and Servers where you have permission to manage your own messages, you will be asked to authenticate before you can purge. This prevents an attack where your account is taken over and the attacker attempts to delete your message content without your consent. 
+
+There is also a secondary effect to this setting, where if you delete more than 15 messages in 30 seconds, or 100 messages in 24 hours, the next message you attempt to delete will also trigger an authentication. This is here to prevent a 'slow bypass' technique that allows an attacker to just use the delete message feature rapidly to simulate purging instead.
+
+Default is On. 
+
+### Allow Embedded Content
+This controls what links are allowed to 'Embed' themselves for rich formatting inside of messages. This can be things like website thumbnails, link previews, and other content. Servers also have a server-level setting that manages this behavior as well. A Server set to On will not override a User's Off (blocks servers who allow embedded content), but a Server set to Off will Override a user's On (block users who allow embedded content). 
+
+This setting does NOT apply to content from KLIPY or messages with attachments.
+
+Default is Off. 
+
+### Load GIFS from KLIPY automatically
+Animated photos, known as .GIF files, are loaded automatically from our service provider, KLIPY. All traffic to and from KLIPY is through our servers, so your client, thus your device, isn't revealing your IP or other data to KLIPY. 
+
+Default is On.
+
+### Share GIF personalization with provider
+To use some of the features of KLIPY, such as Recents, Concord Voice saves a unique identifier and provides that to KLIPY, our service provider. This identifier obfuscates and masks the user, and prevents exposing user-identifying information. Turning this off means your client will routinely rotate this identifier, making it difficult to track you individually across services. 
+
+Default is On.
+
+#### Personalization ID
+In conjunction with sharing, you can see the ID directly. If you desire at anytime, you can rotate this key manually. 
+
+### Search Visibility
+Allows you to be found by more than just a friend code, which can be used to send you friend requests or direct messages. 
+* Username
+* Email
+* Phone Number
+
+## Rich Presence
