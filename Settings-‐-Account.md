@@ -42,3 +42,11 @@ Here, you can set your account flag to allow access and visibility into NSFW-fla
 Completely understandable! There is nothing enforcing you to input your DoB into the platform. This simply just means where content flagged as NSFW, which is up to Server Owners, Admins, and Moderators, will not appear for you without this enabled. There is no way for Concord Voice (our developers, admins, etc) to directly or indirectly moderate this content, as end-to-end encryption makes it impossible for us to see the content of any message, attachment, voice stream, or video stream.
 
 If you want to learn more on how we handle this check, we made a blog post [here](https://concordvoice.com/blog/proving-youre-old-enough-without-proving-who-you-are/) detailing how the device your app is running on handles a basic birthday check and then passes on a simple 'Is 18+' flag to the server, which is stored and protected on our side. This blog post also details how we plan on dealing with Age Verification, ID checks, etc as things continue to evolve. 
+
+#### No show me the code!
+You can find the specific code that manages the DoB functionality in the following files:
+* [NsfwContentGate.tsx](https://github.com/Concord-Voice/Concord-Voice/blob/89d6e7d31e8b7712a89d40d285728b9f8d7202e3/client/desktop/src/renderer/components/Settings/NsfwContentGate.tsx#L39)
+* [evaluateAge.ts](https://github.com/Concord-Voice/Concord-Voice/blob/89d6e7d31e8b7712a89d40d285728b9f8d7202e3/client/desktop/src/renderer/services/system/ageClaim/evaluateAge.ts#L18)
+* [ageClaimService.ts](https://github.com/Concord-Voice/Concord-Voice/blob/89d6e7d31e8b7712a89d40d285728b9f8d7202e3/client/desktop/src/renderer/services/system/ageClaim/ageClaimService.ts#L95)
+* [age/handler.go](https://github.com/Concord-Voice/Concord-Voice/blob/89d6e7d31e8b7712a89d40d285728b9f8d7202e3/services/control-plane/internal/age/handler.go#L66)
+* [table schema - migration 000069](https://github.com/Concord-Voice/Concord-Voice/blob/89d6e7d31e8b7712a89d40d285728b9f8d7202e3/services/control-plane/migrations/000069_age_verification.up.sql#L8) _(this number was a WILDLY ironic coincidence, I swear)_
