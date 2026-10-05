@@ -8,11 +8,11 @@ You can find the settings menu by navigating to the Cog icon in the bottom left 
 ## Navigation
 In order of appearance in the left-hand menu:
 
-* Appearance - Covers the way your client looks. Colors, fonts, and sizes.
-* Privacy & Security - Contains most of your account privacy and security settings, such as presence detection, status, MFA, and sessions.
-* Account - Allows you to customize your profile photo and banner, username, and change your password.
-* Subscriptions - COMING SOON. This page just details our current projected pricing model (subject to change, but hopefully not likely.)
-* Notifications - Make changes to how and when the client notifies you of an event occurring.
-* Audio & Video - Adjust your preferences for how you send and receive audio and video from your client, like quality (bitrate), and includes advanced settings like Codec preferences. 
-* Accessibility - Allows users to use accessibility features such as OS-native screen reading, interface scaling, and motion reduction.
-* About & Updates - Client details, licensing, ToS, Updates, and more can be found here. 
+* **Appearance** - Covers the way your client looks. Colors, fonts, and sizes.
+* **Privacy & Security** - Contains most of your account privacy and security settings, such as presence detection, status, MFA, and sessions.
+* **Account** - Allows you to customize your profile photo and banner, username, and change your password.
+* **Subscriptions** - COMING SOON. This page just details our current projected pricing model (subject to change, but hopefully not likely.)
+* **Notifications** - Make changes to how and when the client notifies you of an event occurring.
+* **Audio & Video** - Adjust your preferences for how you send and receive audio and video from your client, like quality (bitrate), and includes advanced settings like Codec preferences. 
+* **Accessibility** - Allows users to use accessibility features such as OS-native screen reading, interface scaling, and motion reduction.
+* **About & Updates** - Client details, licensing, ToS, Updates, and more can be found here. 
