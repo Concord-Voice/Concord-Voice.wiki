@@ -1,18 +1,20 @@
-Concord Voice features several layers of settings for both normal users and power users. 
+Concord Voice has everyday controls and advanced options in one Settings menu.
 
-# Location
-You can find the settings menu by navigating to the Cog icon in the bottom left of your screen, on the left-hand sidebar, by your user details. 
+## Location
 
-<img width="136" height="100" alt="image" src="https://github.com/user-attachments/assets/39d1ffe4-8d1e-4d5f-a1ff-fe0d54d7b466" />
+Select the gear icon beside your account details at the bottom of the left sidebar.
+
+<img width="136" height="100" alt="Settings gear beside account details in the left sidebar" src="https://github.com/user-attachments/assets/39d1ffe4-8d1e-4d5f-a1ff-fe0d54d7b466" />
 
 ## Navigation
+
 In order of appearance in the left-hand menu:
 
-* **Appearance** - Covers the way your client looks. Colors, fonts, and sizes.
-* **Privacy & Security** - Contains most of your account privacy and security settings, such as presence detection, status, MFA, and sessions.
-* **Account** - Allows you to customize your profile photo and banner, username, and change your password.
-* **Subscriptions** - COMING SOON. This page just details our current projected pricing model (subject to change, but hopefully not likely.)
-* **Notifications** - Make changes to how and when the client notifies you of an event occurring.
-* **Audio & Video** - Adjust your preferences for how you send and receive audio and video from your client, like quality (bitrate), and includes advanced settings like Codec preferences. 
-* **Accessibility** - Allows users to use accessibility features such as OS-native screen reading, interface scaling, and motion reduction.
-* **About & Updates** - Client details, licensing, ToS, Updates, and more can be found here. 
+* **[Appearance](https://github.com/Concord-Voice/Concord-Voice/wiki/Settings-%E2%80%90-Appearance)** - Change colors, fonts, sizes, and window behavior.
+* **[Privacy & Security](https://github.com/Concord-Voice/Concord-Voice/wiki/Settings-%E2%80%90-Privacy-%26-Security)** - Choose who can contact or see you, then manage account protection and sessions.
+* **[Account](https://github.com/Concord-Voice/Concord-Voice/wiki/Settings-%E2%80%90-Account)** - Customize your profile, username, password, and age-access preference.
+* **[Subscriptions](https://github.com/Concord-Voice/Concord-Voice/wiki/Settings-%E2%80%90-Subscriptions)** - See your current plan, proposed paid options, and code redemption. Prices and features may change before launch.
+* **[Notifications](https://github.com/Concord-Voice/Concord-Voice/wiki/Settings-%E2%80%90-Notifications)** - Choose when the client shows an alert or plays a sound.
+* **[Audio & Video](https://github.com/Concord-Voice/Concord-Voice/wiki/Settings-%E2%80%90-Audio-%26-Video)** - Choose your microphone, camera, and outgoing audio and video quality. Advanced options include codec and bitrate controls.
+* **Accessibility** - Screen reading, interface scaling, and motion controls. Documentation in progress.
+* **About & Updates** - Client details, licensing, Terms of Service, and updates. Documentation in progress.
