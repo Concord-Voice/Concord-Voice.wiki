@@ -16,7 +16,7 @@ Default is On.
 
 ### @Mentions
 
-Get alerts for mentions that apply to you, including @username, @role, @here, and @all. More controls by type and server are planned.
+Get alerts for mentions that apply to you, including @username, @role, @here, and @all.
 
 Default is On.
 
@@ -34,17 +34,13 @@ Choose how much of a message your desktop alert shows:
 * **Sender only** - Shows who sent it, without the message. Perfectly balanced, as all things should be.
 * **Hide all details** - Shows a generic New Message alert without a sender or message preview. Is it your friend or that ex? You can find out when you open the app.
 
-Default is Sender only.
-
-**Status:** Sender only is the planned default for new installs. Some older builds start with Sender and message. Your saved choice stays yours.
-
 ### Pause Notifications
 
 Pause desktop popups and chat sounds until you switch them back on. Unread indicators still update.
 
 Default is Off.
 
-> A timer and more detailed controls are planned. For now, this is a manual switch, so set a reminder if you want to turn alerts back on later.
+This is a manual switch, so set a reminder if you want to turn alerts back on later.
 
 ## Sounds
 
@@ -53,8 +49,6 @@ Default is Off.
 Concord Voice plays its own alert sounds for enabled events. Use Master Volume and the sliders for each event to set how loud they play.
 
 Default is On.
-
-> These sounds are still a little buggy. Please be patient and let us know if one misbehaves!
 
 ### Suppress when focused
 
@@ -71,5 +65,3 @@ Want some peace after 2 a.m.? Set your quiet hours here.
 Set one daily start and end time. During that window, Concord Voice pauses desktop popups and chat sounds. Unread indicators still update.
 
 Default is Off.
-
-> More scheduling options are planned. For now, you can set one daily window.

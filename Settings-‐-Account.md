@@ -4,25 +4,19 @@ Here you can change your account settings and choose what other people see on yo
 
 ### Avatar
 
-Your avatar is the photo beside your name. By default, Concord Voice makes one from your username's first initial and your current color scheme. Free accounts can upload a PNG, JPEG, or WebP image up to 5 MiB. The Premium policy allows up to 8 MiB where available.
-
-> Animated avatars and larger uploads are planned for subscribers.
+Your avatar is the photo beside your name. By default, Concord Voice makes one from your username's first initial and your current color scheme. Free accounts can upload a PNG, JPEG, or WebP image up to 5 MiB.
 
 ### Profile Banner
 
-Your banner is the wide image across the top of your profile. Free accounts can upload a PNG, JPEG, or WebP image up to 5 MiB. The Premium policy allows up to 8 MiB where available.
-
-> Animated banners and larger uploads are planned for subscribers.
+Your banner is the wide image across the top of your profile. Free accounts can upload a PNG, JPEG, or WebP image up to 5 MiB.
 
 ### Username
 
-Your username is the stable name people use to identify you. Free accounts can change it once every six months. Paid accounts can change it every three months. Your display name gives you something you can change in the meantime.
-
-**Status:** These calendar-month cooldowns are the planned policy. Older builds use fixed 365-day and 91-day waits. Your account shows the next eligible date that its current build enforces.
+Your username is the stable name people use to identify you. A cooldown applies after you change it; your account shows when you can change it again. Your display name gives you something you can change in the meantime.
 
 #### Why time-gate and limit username changes?
 
-A cooldown makes rapid impersonation harder by limiting how often someone can switch usernames. Paid accounts have a shorter cooldown under our planned subscription policy. Payment alone does not prove someone is trustworthy. This is one layer in a broader abuse-prevention system.
+A cooldown makes rapid impersonation harder by limiting how often someone can switch usernames. It is one layer in a broader abuse-prevention system.
 
 ### Display Name
 
@@ -44,7 +38,7 @@ Enter your current password and your new password twice to change it.
 
 ## NSFW Content Access
 
-The age check is active in the beta, but server-level NSFW content labels and access rules are still planned. Your device checks the birthday you enter and sends signed eligibility results, not the date itself. Check the date before you confirm: a result under 16 disables the account and ends its sessions. Ages 16–17 cannot turn on the NSFW preference. Adults can save it ahead of the content features.
+Your device checks the birthday you enter and sends signed age-eligibility results, not the date itself. Check the date before you confirm: a result under 16 disables the account and ends its sessions. Ages 16–17 cannot turn on the NSFW preference. Adults can save that preference; NSFW-marked channels are not available yet.
 
 ### I'm worried about sharing my personal data, like Date of Birth
 
@@ -52,7 +46,7 @@ Completely understandable! You do not need to enter a birth date to create an ac
 
 Concord Voice cannot read end-to-end encrypted message, attachment, voice, or video contents in transit. The service still handles delivery metadata, and server owners and moderators manage their communities.
 
-Read [how Concord Voice checks age without storing your birthday](https://concordvoice.com/blog/proving-youre-old-enough-without-proving-who-you-are/) for more detail on the current check and what we are still planning.
+Read [how Concord Voice checks age without storing your birthday](https://concordvoice.com/blog/proving-youre-old-enough-without-proving-who-you-are/) for more detail.
 
 #### No, show me the code!
 

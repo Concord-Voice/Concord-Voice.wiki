@@ -1,7 +1,5 @@
 Use Privacy & Security to choose who can contact you, what others can see, and how you protect your account.
 
-**Default rollout:** The stated Friends-of-Friends, incoming friend-request, server-voice detail, and private-call defaults are planned for new settings. Older builds can differ. Existing saved choices remain yours.
-
 ## Privacy
 
 ### Protect Concord windows from screen capture
@@ -25,11 +23,9 @@ Default is Friends + Server.
 
 Turn this on to allow eligible friends of friends to DM you when Who Can DM You is set to Friends or Friends + Server. No One forces this Off. Everyone already permits those messages. When Rich Presence is shared with Friends, this can also expand who sees it.
 
-Default is On.
-
 ### Auto-Accept Friend Request from Codes
 
-A friend code gives someone a way to request you as a friend even without a shared server. By default, you review and accept that request yourself. Turn on auto-accept if you want requests made through your code accepted for you. No One under Who Can Send You Friend Requests still blocks incoming requests.
+A friend code lets someone request you as a friend when your incoming-request setting allows it. By default, you review and accept that request yourself. Turn on auto-accept if you want eligible code requests accepted for you. No One under Who Can Send You Friend Requests still blocks incoming requests.
 
 Default is Off.
 
@@ -38,12 +34,8 @@ Default is Off.
 This controls incoming requests. You can still send a request to someone whose settings allow it.
 
 * **No One** - Other people cannot send you friend requests, including through a friend code.
-* **Mutual Servers** - Someone in a server you share or with an accepted friend in common can send a request. A valid friend code also works without either connection.
+* **Mutual Servers** - Someone in a server you share can send a request. A friend code does not override this setting.
 * **Everyone** - Someone who knows your exact username, user ID, or friend code can send a request. Search Visibility still controls whether ordinary search shows your account.
-
-Default is Mutual Servers.
-
-**Status:** The mutual-friend and friend-code exceptions are planned with the friend-request update. Older builds may use a narrower gate.
 
 ### Require Authentication before purging
 
@@ -75,13 +67,7 @@ Settings shows the rotatable value your device sends to Concord Voice, not the I
 
 ### Search Visibility
 
-Username search is available when you turn it on. You may also see Email and Phone number toggles in Settings, but account search does not use them yet. Those methods are planned:
-
-* Username
-* Email
-* Phone number
-
-Each is Off by default. A planned update will let someone who shares a server or an accepted friend with you find you through Add Friend even with username search Off, unless you set incoming friend requests to No One. A valid friend code gives someone a way to request you without either connection once the friend-request update ships. Search Visibility does not override Who Can Send You Friend Requests.
+Turn on Username search if you want others to find you by username. The Email and Phone number switches do not make accounts searchable. Search Visibility does not override Who Can Send You Friend Requests.
 
 ## Rich Presence
 
@@ -97,13 +83,13 @@ Default is On.
 
 Choose who can see that you are in a server voice channel. Viewers must also be allowed to see that channel. Show details can include the channel and server name.
 
-Default is Friends in server. Show details defaults to Off.
+The default audience is Friends in server.
 
 ### Private Call
 
 Choose who can see that you are in a private call: Off, Friends, or Servers. Servers lets people in a server you share see that a private call is happening. Show details can include the participant count for group calls, but never participant names.
 
-Default is Friends. Show details defaults to Off.
+Show details defaults to Off.
 
 ### Who Can See Your Custom Status
 
@@ -144,12 +130,11 @@ Multifactor authentication (MFA) adds another check when you sign in or perform 
 * **Hardware key** - A physical security key you have with you. It may ask for a PIN or another local check.
 * **Platform authenticator** - A built-in passkey method supplied by your device or operating system. It may ask for a PIN or biometric check.
 * **Authenticator app** - An app that generates a time-based one-time password, usually a new code every 30 seconds. Scan the QR code during setup, then use the current code when you sign in. Save your backup codes somewhere safe in case you lose access to the app.
-* **Email / SMS** - Weaker options, so start with a security key, platform authenticator, or authenticator app. Concord Voice requires a stronger method before you can activate email codes. SMS is not available yet.
+* **Email** - A weaker option than a security key or authenticator app. Concord Voice requires a stronger method before you can activate email codes.
 
-### Email / SMS Additional Settings
+### Email Additional Settings
 
 * **Recovery only** - Use email codes for account recovery, not ordinary sign-in or sensitive actions.
-* **Hardened Mode (planned)** - Require both email and SMS codes when this option becomes available.
 * **Backup Email** - Set another email address for account recovery if you lose access to the address on your account.
 
 ### Recovery Key
@@ -175,10 +160,6 @@ Default is Off.
 * **Require SSO for sign-in** - When on, you must sign in through the linked SSO provider rather than with a password.
 
 Default is On if you created the account with Google or Apple. Otherwise, it is Off.
-
-## Activity History
-
-A private timeline of your Rich Presence activity is planned. This feature is currently paused.
 
 ## Active Sessions
 
