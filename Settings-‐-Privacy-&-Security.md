@@ -21,25 +21,27 @@ Default is Friends + Server.
 
 ### Allow Friends-of-Friends
 
-Turn this on to allow eligible friends of friends to DM you when Who Can DM You is set to Friends or Friends + Server. No One forces this Off. Everyone already permits those messages. When Rich Presence is shared with Friends, this can also expand who sees it.
+Turn this on to allow eligible friends of friends to DM you when Who Can DM You is set to Friends or Friends + Server. No One forces this Off. Everyone already permits those messages. When Rich Presence is shared with Friends, this expands who sees it to Friends-of-Friends as well.
 
 ### Auto-Accept Friend Request from Codes
 
 A friend code lets someone request you as a friend when your incoming-request setting allows it. By default, you review and accept that request yourself. Turn on auto-accept if you want eligible code requests accepted for you. No One under Who Can Send You Friend Requests still blocks incoming requests.
 
+You can still manually enable or disable Auto-Accept when you generate friend codes to share, so this is not permanent via this setting only.
+
 Default is Off.
 
 ### Who Can Send You Friend Requests
 
-This controls incoming requests. You can still send a request to someone whose settings allow it.
+This controls incoming requests. You can still send a request to someone whose settings allow it. Sending a Friend Code to someone does not guarantee the request makes it back to you, as it will still be dictated by this setting.
 
 * **No One** - Other people cannot send you friend requests, including through a friend code.
-* **Mutual Servers** - Someone in a server you share can send a request. A friend code does not override this setting.
-* **Everyone** - Someone who knows your exact username, user ID, or friend code can send a request. Search Visibility still controls whether ordinary search shows your account.
+* **Mutual Servers** - Someone in a server you share can send a request. 
+* **Everyone** - Someone who can search you based on your search visibility, shares a mutual server, is in a mutual group DM, or has a friend code can send a request. Search Visibility still controls whether ordinary search shows your account.
 
 ### Require Authentication before purging
 
-When this is on, Concord Voice asks you to authenticate before bulk-purging messages in a DM or group chat. Repeated single-message deletes and large self-purges in servers can also trigger an identity check before more messages are deleted. Depending on your account and the server's rules, that check may use multifactor authentication (MFA) or your password.
+When this is on, Concord Voice asks you to authenticate before bulk-purging messages in a DM or group chat. Repeated single-message deletes and large self-purges in servers can also trigger an identity check before more messages are deleted. Depending on your account and the server's rules, that check may use multi-factor authentication (MFA) or your password. This helps reduce the risk of malicious actors purging your account during account takeovers (but is not fool-proof).
 
 Default is On.
 
@@ -51,19 +53,18 @@ Default is Off.
 
 ### Load GIFs from KLIPY automatically
 
-Turn this on to load GIFs automatically through Concord Voice's KLIPY proxy. Your device does not make the GIF request directly to KLIPY.
+Turn this on to load GIFs automatically through Concord Voice's KLIPY proxy. Your device does not make the GIF request directly to KLIPY, so your IP and host's information isn't exposed.
 
 Default is On.
 
 ### Share GIF personalization with provider
-
-Concord Voice stores a rotatable value on your device. Its server combines that value with your account ID to make a different ID for KLIPY. KLIPY does not receive your account ID or the value shown in Settings. Leave personalization on for features such as Recents. Turn it off to use a temporary value that changes about every 30 minutes. Recents will be unavailable. A stable provider ID can still link activity, so this is a privacy choice, not an anonymity guarantee.
+Turn this on to use one ID for GIF browsing and sharing. That ID connects GIFs you share to your Recent list. Concord Voice creates it from the Personalization ID shown below and your account ID. KLIPY receives neither of those original values. Turn this off to use a temporary ID for GIF browsing. It changes about every 30 minutes, and the Recent tab is unavailable. KLIPY can still connect requests that use the same temporary ID.
 
 Default is On.
 
 #### Personalization ID
 
-Settings shows the rotatable value your device sends to Concord Voice, not the ID KLIPY receives. You can rotate it manually whenever you like.
+Think of this as the reset handle for your GIF history. Concord Voice uses it to make the separate ID KLIPY sees. Rotate it to start a new Recent list. Rotating does not ask KLIPY to delete activity tied to the old ID. Turn personalization off, and Concord Voice keeps your saved ID on this device, but stops using it for GIF browsing, and instead the ID shown here becomes a different, temporary ID that changes about every 30 minutes. If you turn personalization back on, Concord Voice uses your _originally_ saved ID again.
 
 ### Search Visibility
 
