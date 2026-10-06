@@ -87,8 +87,7 @@ Automatically tune into screen shares - When this setting is enabled and you joi
 
 ### Advanced Settings 
 We will only cover what changes with advanced settings and will not rehash anything that basic settings have already covered. 
-
-#### Congestion Priority - Similar to Content Type, Concord Voice will attempt to prioritize either quality of stream of smoothness of stream under less-than-favorable conditions that limit your ability to have both. 
+* Congestion Priority - Similar to Content Type, Concord Voice will attempt to prioritize either quality of stream of smoothness of stream under less-than-favorable conditions that limit your ability to have both. 
 
 #### Codec & Hardware
 Under Codec & Hardware, you can view what active codecs are in use by your client and whether they are hardware or software, as well as all available ones your client can use. These are based on your host, and will change device from device. 
