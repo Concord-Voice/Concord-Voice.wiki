@@ -1,4 +1,3 @@
-# Subscriptions
-At this time, this page is idle. The only intractable piece is Redeem A Code, which if you find one, go for it! 
+Subscriptions are on their way. For now, this page shows your current plan, a feature comparison, proposed paid options, and a Redeem a Code form. If Concord Voice sent you a code, enter it there to unlock what it offers.
 
-Currently this does show projected pricing and features of our subscription plans. These are subject to change (tho we don't expect them to without major shifts in market and hosting conditions).
+The prices and features shown here are proposed, not final. They may change before subscriptions launch.

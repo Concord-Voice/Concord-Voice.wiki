@@ -1,181 +1,198 @@
-# Privacy & Security
-Privacy & Security holds many of the core functional features that manage how Concord Voice presents you to other users, and how accessible you want to make you, the user, to other users. 
+Use Privacy & Security to choose who can contact you, what others can see, and how you protect your account.
 
-## Privacy 
+**Default rollout:** The stated Friends-of-Friends, incoming friend-request, server-voice detail, and private-call defaults are planned for new settings. Older builds can differ. Existing saved choices remain yours.
 
-### Protect Concord windows from screen capture 
-This setting is used to let Windows or macOS (not available on Linux) to hide Concord Voice windows from screen capture capabilities. This is not always fool-proof, but provides a layer of protection to hide your client from accidentally being shared to other users by Concord Voice or other screen-sharing software. 
+## Privacy
+
+### Protect Concord windows from screen capture
+
+On Windows and macOS, Concord Voice asks the operating system to keep its main window and picture-in-picture call windows out of screen captures. Some capture methods can still record them, so check your share preview before you go live. This control is unavailable on Linux.
 
 Default is Off.
 
 ### Who Can DM You
-This setting is used to determine who can send you direct messages. You can select:
-* No One - Direct Messages are virtually disabled for you, and no one can reach out to you directly. 
-* Friends - Anyone who you've friended on the client is able to send you messages.
-* Friends + Server - Anyone you've friended or users you share a mutual server with can send you messages. 
-* Everyone - Anyone and everyone who finds you as a user can send you a message. Even with this enabled, its still kinda difficult to reach out to you unless you make yourself more easily findable; see 'Search Visibility' below.
 
-Default is Friends + Server
+Choose who can send you direct messages (DMs):
+
+* **No One** - Nobody can start or continue a DM with you while this is selected. Existing conversations stay in your history.
+* **Friends** - People you have added as friends can DM you.
+* **Friends + Server** - Friends and people in a server you share can DM you.
+* **Everyone** - Anyone who can find or otherwise identify your account can try to DM you. Search Visibility below controls whether you appear in ordinary search.
+
+Default is Friends + Server.
 
 ### Allow Friends-of-Friends
-This toggle allows you to, in addition to the setting above, also allow Second-Degree messages from Friends of Friends on your friends list. This is togglable only when the Friends and Friends + Server options are selected above. When No One is selected, it is force-toggled Off, and when Everyone is selected it is force-toggled on. 
 
-> Important Note: This also expands the visibility of your Rich Presence feature, if you have it enabled, to these users, specifically when it is set to Friends tier. See 'Rich Presence' below for more info. 
+Turn this on to allow eligible friends of friends to DM you when Who Can DM You is set to Friends or Friends + Server. No One forces this Off. Everyone already permits those messages. When Rich Presence is shared with Friends, this can also expand who sees it.
 
 Default is On.
 
 ### Auto-Accept Friend Request from Codes
-By Default Friend Codes are the only way to send and receive friend requests, and the user who sends a friend code must manually accept all friend requests that come to them using that code. If users want to make the process more streamlined, they can choose to, by default, allow all friend codes sent to auto-accept any friend requests received via that code. 
 
-Default is Off. 
+A friend code gives someone a way to request you as a friend even without a shared server. By default, you review and accept that request yourself. Turn on auto-accept if you want requests made through your code accepted for you. No One under Who Can Send You Friend Requests still blocks incoming requests.
 
-### Who Can Send you Friend Requests
-In addition to controlling direct message access, you can control who is allowed to send you Friend Requests, even if the sender has a Friend Code. This prevents the accidental leak of a Friend Code you shared from being used outside your intended audience. 
+Default is Off.
 
-* No One - No one can send you friend requests, which effectively disables your ability to add new friends.
-* Mutual Servers - Anyone part of a mutual server can send you a friend request.
-* Everyone - Anyone with your friend code can send you a friend request.
+### Who Can Send You Friend Requests
 
-Default is Mutual Servers
+This controls incoming requests. You can still send a request to someone whose settings allow it.
+
+* **No One** - Other people cannot send you friend requests, including through a friend code.
+* **Mutual Servers** - Someone in a server you share or with an accepted friend in common can send a request. A valid friend code also works without either connection.
+* **Everyone** - Someone who knows your exact username, user ID, or friend code can send a request. Search Visibility still controls whether ordinary search shows your account.
+
+Default is Mutual Servers.
+
+**Status:** The mutual-friend and friend-code exceptions are planned with the friend-request update. Older builds may use a narrower gate.
 
 ### Require Authentication before purging
-When you attempt to purge messages using the Purge feature in Direct Messages and Servers where you have permission to manage your own messages, you will be asked to authenticate before you can purge. This prevents an attack where your account is taken over and the attacker attempts to delete your message content without your consent. 
 
-There is also a secondary effect to this setting, where if you delete more than 15 messages in 30 seconds, or 100 messages in 24 hours, the next message you attempt to delete will also trigger an authentication. This is here to prevent a 'slow bypass' technique that allows an attacker to just use the delete message feature rapidly to simulate purging instead.
+When this is on, Concord Voice asks you to authenticate before you bulk-purge your messages in DMs, group chats, or servers where you have purge permission. A separate safety limit slows repeated single-message deletes: after 15 in 30 seconds or 100 in 24 hours, confirm with multifactor authentication (MFA) or wait for the window to end.
 
-Default is On. 
+Default is On.
 
 ### Allow Embedded Content
-This controls what links are allowed to 'Embed' themselves for rich formatting inside of messages. This can be things like website thumbnails, link previews, and other content. Servers also have a server-level setting that manages this behavior as well. A Server set to On will not override a User's Off (blocks servers who allow embedded content), but a Server set to Off will Override a user's On (block users who allow embedded content). 
 
-This setting does NOT apply to content from KLIPY or messages with attachments.
+Turn this on to load link previews and other embedded content in messages. Turn it off to show links as text. In a server, previews load only when both your setting and the server's setting allow them. Either side can turn them off. Moderators with Manage All Messages can also suppress an embed on an individual message. This setting does not apply to KLIPY GIFs or message attachments.
 
-Default is Off. 
+Default is Off.
 
-### Load GIFS from KLIPY automatically
-Animated photos, known as .GIF files, are loaded automatically from our service provider, KLIPY. All traffic to and from KLIPY is through our servers, so your client, thus your device, isn't revealing your IP or other data to KLIPY. 
+### Load GIFs from KLIPY automatically
+
+Turn this on to load GIFs automatically through Concord Voice's KLIPY proxy. Your device does not make the GIF request directly to KLIPY.
 
 Default is On.
 
 ### Share GIF personalization with provider
-To use some of the features of KLIPY, such as Recents, Concord Voice saves a unique identifier and provides that to KLIPY, our service provider. This identifier obfuscates and masks the user, and prevents exposing user-identifying information. Turning this off means your client will routinely rotate this identifier, making it difficult to track you individually across services. 
+
+Concord Voice stores a rotatable value on your device. Its server combines that value with your account ID to make a different ID for KLIPY. KLIPY does not receive your account ID or the value shown in Settings. Leave personalization on for features such as Recents. Turn it off to use a temporary value that changes about every 30 minutes. Recents will be unavailable. A stable provider ID can still link activity, so this is a privacy choice, not an anonymity guarantee.
 
 Default is On.
 
 #### Personalization ID
-In conjunction with sharing, you can see the ID directly. If you desire at anytime, you can rotate this key manually. 
+
+Settings shows the rotatable value your device sends to Concord Voice, not the ID KLIPY receives. You can rotate it manually whenever you like.
 
 ### Search Visibility
-Allows you to be found by more than just a friend code, which can be used to send you friend requests or direct messages. 
+
+Username search is available when you turn it on. You may also see Email and Phone number toggles in Settings, but account search does not use them yet. Those methods are planned:
+
 * Username
 * Email
-* Phone Number
+* Phone number
 
-These all are Default to Off. 
+Each is Off by default. A planned update will let someone who shares a server or an accepted friend with you find you through Add Friend even with username search Off, unless you set incoming friend requests to No One. A valid friend code gives someone a way to request you without either connection once the friend-request update ships. Search Visibility does not override Who Can Send You Friend Requests.
 
 ## Rich Presence
-Rich Presence is a feature that allows Concord Voice and third-party apps that connect with us to display your activity both inside of Concord Voice and other apps such as games. This adoption is based on the applications implementing rich presence features, but at a basic level, Concord Voice can potentially identify things like games and display them as your current activity to other users you want to see it.
+
+Rich Presence lets you choose who sees your activity in Concord Voice, such as a server voice session or private call.
 
 ### Share Rich Presence
-Enables or disables this feature.
 
-Default is On
+Turn Rich Presence on or off.
+
+Default is On.
 
 ### Server Voice
-Allows you to set who can see when you're in a Voice Channel inside a server. Note that this is only visible to members of that server and friends who are members of that server. Additionally, they must have the privilege/right to see that Voice Channel on the server. Else, this does not appear. 
 
-Default is Friends in server
-Show details Defaults to Off.
+Choose who can see that you are in a server voice channel. Viewers must also be allowed to see that channel. Show details can include the channel and server name.
+
+Default is Friends in server. Show details defaults to Off.
 
 ### Private Call
-Like Voice Channels in Servers, you can also broadcast when you are in a private call with a user or a group.
 
-Default is Friends.
-Show Details Defaults to Off. 
+Choose who can see that you are in a private call: Off, Friends, or Servers. Servers lets people in a server you share see that a private call is happening. Show details can include the participant count for group calls, but never participant names.
 
-### Who can See Your Custom States
-In addition to Rich Presence, you can set a custom status. This determines who can see this custom status in addition to your Rich Presence. 
+Default is Friends. Show details defaults to Off.
+
+### Who Can See Your Custom Status
+
+Choose who can see the status you write for yourself.
 
 #### Exceptions
-This allows you to set exceptions to custom statuses and prevent certain Friends from seeing them. 
 
-## System Permissions 
-These are the permissions Concord Voice will ask your operating system for access. This is to enable certain core features from functioning. 
+You can hide your custom status from selected friends.
 
-### Secure Storage 
-This is the only permission which is required by Concord Voice to function. This is how we store your authentication tokens and secure keys, preventing them from being easily fetched and exposed by someone who may have access to your system without your consent. 
+## System Permissions
+
+Concord Voice asks your operating system for these permissions when a feature needs them.
+
+### Secure Storage
+
+Secure Storage is required to keep login tokens and encryption keys safe on your device.
 
 ### Microphone
-Required in order for people to hear you while in a Voice Call.
+
+Allow this so people can hear you in a voice call.
 
 ### Camera
-Required in order for people to see you when you're in a Voice Call and activating your Camera.
 
-### Screen Recording 
-Required in order for you to share individual applications or your screen while in Voice Calls. 
+Allow this so people can see your camera video when you turn it on.
+
+### Screen Recording
+
+Allow this to share an application or your screen in a voice call.
 
 ### Notifications
-Required if you want notified of incoming messages or calls when the application is not in focus. 
 
-## Multi-Factor Authentication
-Allows users to set up an additional layer of protection for their account's protection. MFA, as its abbreviated, makes it so you have to have your password plus one additional method to log into your account. People most commonly know it as a temporary one-time-password (TOTP) code that is generated by an application on your phone, but there are a few ways to establish MFA. 
+Allow this to get desktop alerts for messages and incoming calls.
 
-* Hardware Keys - These are physical devices required to have possession of, and if configured, know an access code or PIN to in order to use for login. These are typically considered the most secure method of MFA as its an isolated device you must have physical possession over in addition to your password and device with the app.  
-* Platform Authenticator - These are authenticators that are typically tied to your host's operating system, like Windows Hello, Apple Face ID or Touch ID, etc. These will likely require some form of biometrics in order to use. 
-* Authenticator App.- The trusted workhorse for the vast majority of people, these generate temporary one-time passwords (TOTP) every thirty seconds. You can scan a QR code or manually paste the code to gain access. In addition to setting this mode up, you will be given Backup Codes that can be used as an emergency method to gain access to your account.
+## Multifactor Authentication
 
-> Please ensure you save and secure your copies of the backup codes to have in an emergency, such as losing access to your authenticator app or device it is on. 
+Multifactor authentication (MFA) adds another check when you sign in or perform a sensitive action. You can choose from these methods:
 
-* Email / SMS - Not recommended, but better than nothing. Concord Voice will not allow users to activate this form until another form above is already active. It is generally agreed upon in cybersecurity that emails and text messages being used for authentication aren't actually considered real forms of MFA. 
-
-> SMS/Text Messages are currently not available just yet as we work to get working with a provider. This takes a bit more time than you think, with lots of legal hurdles regarding sending text messages and carrier rules that differ based on country. 
+* **Hardware key** - A physical security key you have with you. It may ask for a PIN or another local check.
+* **Platform authenticator** - A built-in passkey method supplied by your device or operating system. It may ask for a PIN or biometric check.
+* **Authenticator app** - An app that generates a time-based one-time password, usually a new code every 30 seconds. Scan the QR code during setup, then use the current code when you sign in. Save your backup codes somewhere safe in case you lose access to the app.
+* **Email / SMS** - Weaker options, so start with a security key, platform authenticator, or authenticator app. Concord Voice requires a stronger method before you can activate email codes. SMS is not available yet.
 
 ### Email / SMS Additional Settings
-To combat this being a potentially vulnerable means of getting access to your account, there are two settings we provide, which can reduce exposure.
 
-* Recovery only - Limits the use of Email/SMS codes to the use of account recovery, however, they won't be used for login or sensitive actions. 
-* Hardened Mode (COMING SOON) - Enforce the use of BOTH Email and SMS codes instead of just one or the other. This makes the use of email and SMS a bit more secure, since it needs both forms. Attackers would then need to both compromise your email account and your phone or phone number. 
-* Back Email - Similar to Recovery only above, a backup email is just for the use of recovering an account if both the account and email it is associated to is compromised. 
+* **Recovery only** - Use email codes for account recovery, not ordinary sign-in or sensitive actions.
+* **Hardened Mode (planned)** - Require both email and SMS codes when this option becomes available.
+* **Backup Email** - Set another email address for account recovery if you lose access to the address on your account.
 
 ### Recovery Key
-Recovery keys are your last resort to gaining access back to your account when all else fails. If you fail to maintain it along with any other method to your account, you may lose access to your message history or even be permanently locked out of your account. 
+
+Your recovery key is a last resort for regaining access. Store it somewhere safe. If you lose it along with your other recovery methods, you may lose message history or access to your account.
 
 ### Trusted Devices
-Allows you to set a trusted device that has elevated privilege to recover your account should you be locked out. 
+
+Choose a device you trust to help recover your account if you are locked out.
 
 ### Recovery Circle
-You can choose to distribute your recovery key amongst your friends list. This technique is known as Shamir's Secret Sharing, which creates a trusted circle that share pieces of your recovery key that your friends then encrypt. In order to protect it from misuse, you need a minimum of two (2) people in this circle, but can have as many as seven (7). The more in the circle, the less likely the key is lost due to users losing their own access. Each has their own share of the key, and would take multiple members to reassemble it. 
 
-When using it to recover your account, the users will receive a notification asking them to verify the recovery of your account and you are recovering it. 
+Concord Voice splits your encrypted-message private key into shares and encrypts one share for each trusted contact. Choose two to seven contacts, then set how many must help restore the key. At least two are required. No single contact can reconstruct the full key alone.
 
 ## SSO Security
-Single Sign-On, or SSO, is when you use Apple or Google to login to Concord Voice. 
 
-* Trust SSO provider verification - If you enable this, it will allow you to bypass MFA when you login with Apple or Google.
+Single sign-on (SSO) lets you sign in with Apple or Google.
 
-Default is Off.  
-> We highly recommend keeping this disabled, and only enable it if you enforce MFA with your provider's account.
+* **Trust SSO provider verification** - When enabled, this lets a sign-in through that provider bypass Concord Voice's MFA check. Keep it off unless you have strong MFA on the provider account.
 
-* Require SSO for sign-in - If off, it allows passwords to be used to login to the account. If on, it forces the use of SSO to sign into the account. 
+Default is Off.
 
-Default is On if you originally created your Concord Voice account with Google or Apple. Default is Off if you did not. 
+* **Require SSO for sign-in** - When on, you must sign in through the linked SSO provider rather than with a password.
 
-## Activity History 
-Allows you to keep a self-only timeline of Rich Presence activity for you to audit at anytime. 
+Default is On if you created the account with Google or Apple. Otherwise, it is Off.
 
-> Currently this feature is paused and will be released at a later date. 
+## Activity History
 
-## Active Sessions 
-Shows you devices that are actively logged into your account, including a semi-masked IP address to identify hosts you may not be familiar with. 
+A private timeline of your Rich Presence activity is planned. This feature is currently paused.
+
+## Active Sessions
+
+Review devices that are signed in to your account. Revoke a session you do not recognize.
 
 ### Session Revocation
-* Secure - Authentication is required to revoke sessions under most circumstances to prevent account takeovers and lockouts. 
-* Simple - Authentication isn't required to revoke sessions except under rare circumstances. 
+
+* **Secure** - Concord Voice asks you to authenticate when you revoke sessions under certain circumstances.
+* **Simple** - Authenticate once, then manage sessions without repeating the check for a short period.
 
 ### Revoke All Sessions
-Allows you to, in a single button, revoke all active sessions.
 
-> Warning: Revoking your individual session or all sessions will log you out of the client you are currently in as well. Use this at your own risk!
+Revoke every active session with one action. This includes the session you are using now, so Concord Voice will sign you out.
 
 ## Past Sessions
-Shows you past sessions on your account over the last 30 days to audit any unknown or suspicious activity. 
+
+Review recent session activity for a device or sign-in you do not recognize.

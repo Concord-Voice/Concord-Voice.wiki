@@ -1,63 +1,75 @@
-# Notifications
-Here, you can control when the client will ding you for certain events (or all of them if you're so brave enough!)
+Choose when Concord Voice gives you a nudge, a ding, or both. You can turn on every alert if you feel brave.
 
 ## Desktop Notifications
 
 ### Enable Desktop Notifications
-A simple toggle to allow notifications from the client to your operating system's native notifications manager. 
+
+Turn this on to let Concord Voice show alerts through your operating system's notification system.
 
 Default is On.
 
 ### Direct Messages
-Receive a notification for a Direct Message (DM), which includes Group DMs.
+
+Get alerts for direct messages (DMs), including group DMs.
 
 Default is On.
 
-### @Mentions 
-Receive a notification for when you're directly mentioned by @username, a @role, @here, or @all under any context. You will further be able to tune these in a future update by type, and by server.
+### @Mentions
+
+Get alerts for mentions that apply to you, including @username, @role, @here, and @all. More controls by type and server are planned.
 
 Default is On.
 
 ### All Messages
-Receive a notification for every message ever! Your parasocial skills must be S-Class. 
+
+Get alerts for new channel messages you can access. Yes, this can get loud. Your notification skills may need to be S-Class.
 
 Default is Off.
 
-### Notification Content 
-Sets what content appears in the notification that comes from your operating system. 
-* Sender and Message - Shows both who sent the message and a snippet of the message contents itself. This could potentially expose your message to those looking at your screen and can view the notification. 
-* Sender only - Shows only who sent the message, and does not display any content from the message. Perfectly balanced, as all things should be.
-* Hide all details - Receive only a notification with nothing else telling you about what it is or who it's from. Is it a notification from your friend or from that ex? Let's find out! 
+### Notification Content
 
-Default is set to Sender only
+Choose how much of a message your desktop alert shows:
+
+* **Sender and message** - Shows who sent it and a snippet of the message. Other people who can see your screen may see the snippet too.
+* **Sender only** - Shows who sent it, without the message. Perfectly balanced, as all things should be.
+* **Hide all details** - Shows a generic New Message alert without a sender or message preview. Is it your friend or that ex? You can find out when you open the app.
+
+Default is Sender only.
+
+**Status:** Sender only is the planned default for new installs. Some older builds start with Sender and message. Your saved choice stays yours.
 
 ### Pause Notifications
-A quick toggle to pause any notifications until you decide to receive them again. 
+
+Pause desktop popups and chat sounds until you switch them back on. Unread indicators still update.
 
 Default is Off.
 
-> We will refine this setting more, such as timers and other granularity. As of right now, it is a manual toggle. So if you want notifications to come back eventually, set a reminder for yourself to be notified so you can be notified! 
+> A timer and more detailed controls are planned. For now, this is a manual switch, so set a reminder if you want to turn alerts back on later.
 
 ## Sounds
 
 ### Enable Notification Sounds
-This enables the notification sounds that can occur with Concord Voice when receiving notifications. These will override default sounds of your Operating System for incoming notifications. 
+
+Concord Voice plays its own alert sounds for enabled events. Use Master Volume and the sliders for each event to set how loud they play.
 
 Default is On.
 
-> Note: These are a little buggy still so please be patient and let us know of any issues you have with them! 
+> These sounds are still a little buggy. Please be patient and let us know if one misbehaves!
 
 ### Suppress when focused
-Prevents the client from making any notification sounds when you're focused on the client and the relevant channel that the notification would spawn from. 
+
+When Concord Voice is focused on the conversation that produced an alert, this setting suppresses its desktop popup and sound. You are already looking at the message.
 
 Default is On.
 
 ## Quiet Hours
-Want to be left alone after 2am in the morning? This is the place for you!
+
+Want some peace after 2 a.m.? Set your quiet hours here.
 
 ### Enable Quiet Hours
-Suppresses notifications, sounds, and popups during the time window you specify. When enabled, you simply set a Start Time and an End Time for when the notifications should be suppressed. 
 
-Default is Off. 
+Set one daily start and end time. During that window, Concord Voice pauses desktop popups and chat sounds. Unread indicators still update.
 
-> This will be fleshed out more in a future update, so bear with us on the current state of only one set time frame. 
+Default is Off.
+
+> More scheduling options are planned. For now, you can set one daily window.

@@ -1,112 +1,148 @@
-# Audio & Video
-This section of settings is the real meat and potatoes of Concord Voice. Here you customize your audio and video experience with as little or as much control as we can currently offer.
+These settings are the real meat and potatoes of Concord Voice. Choose your devices, set the quality of the audio and video you send, and fine-tune the controls if you want more than a few presets. Boost Quiet Users is the exception: it adjusts audio you hear from other people.
+
+**Default rollout:** The stated Auto Gain Control, Adaptive Frame Size, FEC Headroom, and Advanced DTX defaults are intended for the next client release. Older builds can differ, and saved settings remain yours.
 
 ## Device Configuration
-Allows you to set what devices you want audio and your webcam to flow through. You also have the option to test each one of these devices to ensure it is functioning correctly. 
+
+Choose the devices you want to use. If a test or preview control is available for a device, use it before a call. It is much easier to fix a silent mic here than while everyone is waiting for you to say something.
 
 ### Input
-This is your microphone, and is used to send data into your computer and out to others. 
 
-Default is System Default.
+Input is the microphone other people hear. Default is **System Default**.
 
 ### Output
-This is your speakers, headphones, or earbuds, and is used to receive data input from others and output to you. 
 
-Default is System Default.
+Output is the speakers, headphones, or earbuds you hear. Default is **System Default**.
 
 ### Camera
-This is the video camera you will use when streaming a visage of your physical form (typically a webcam). Astral projections may or may not render correctly. 
 
-Default is System Default.
+Camera is the video other people see when you turn it on (astral projections may vary). Default is **System Default**.
 
-## Audio Configuration 
-Audio Configuration can be done in either a basic settings format, where we've preconfigured profiles for you to make things as simple as moving a slider and picking a toggle here and there, or advanced settings, where you gain maximum control over your transmission.
+## Audio Configuration
+
+Basic Settings give you a Quality slider and a few useful switches. Advanced Settings keep the same Quality tiers and add controls for the Opus codec, error recovery, and transport.
 
 ### Basic Settings
-
-#### Quality 
-There are a total of seven presets of quality for Concord Voice, four of which are free and three are tied to a subscription. 
-
-Feel free to adjust the slider to determine what works best in terms of performance vs quality. Performance goes more left, while quality slides to the right.
-
-Default is Standard - 96 kbps.
-
-#### Processing 
-* Noise Cancellation - Used to actively filter out background noise as to isolate your voice and not send sounds from around you. Default is On.
-* Echo Cancellation - Used to prevent 'back feeding' audio coming from your own speakers, which specifically occurs when a user in your channel speaks and your microphone accidentally picks up their voice, thus sending that back to the users in your voice channel. This simulates an echo for everyone else. Default is On. 
-* Auto Gain Control - This setting automatically adjusts how much 'energy,' or gain, is in your voice, which changes how loud others perceive you are. This is useful if you have a stationary microphone and move around your space a bit, which then allows the client to compensate by making you louder or softer based on positioning. The drawback is that it also can amplify unintended sounds, and suddenly approaching your mic after being far away might not give it time to adjust down. It's also known to just making itself super sensitive in an attempt to pick up any noise when there are prolonged silences, tho features like DTX tend to negate this at least a little. Everyone should test individually to determine the best fit for their acoustics and setup. Default is Off. 
-* Input Noise Gate - Very useful, especially when paired with Noise Cancellation. This is essentially an 'auto-mute' feature, which enforces a gate that turns your mic on and off once a certain amplitude (or loudness) threshold is achieved, denoted in something called [decibels relative to full scale](https://en.wikipedia.org/wiki/DBFS), or dBFS. When you talk, you register a certain dBFS level. As you do, you can use that level to make a determination on approximately what is the minimum amplitude your voice comes through, then set that number as your gate. This prevents softer sounds, background noise, and things like taps from coming through your mic, supplementing as Noise Cancellation. When enabled, you will see the Gate Threshold slider appear below it so you can set the gate level. Default is Off, because we encourage users to turn it on and test first. 
-> Please note that dBFS is technically a negative, so if you want a higher threshold, you go closer to zero (0) dBFS. If you want a lower one, go closer to negative-eighty (-80) dBFS. Default is Off. 
-
-> Note: This setting is always thrown a bit off with Auto Gain Control, as adjusting gain can make your dBFS go up and down. 
-* Boost Quiet Users - This setting allows those receiving audio to boost that incoming audio if it falls under a certain threshold, almost opposite of a Noise Gate. You can adjust this setting to ensure that users who fall below a certain dBFS get boosted to a more comfortable level so you can still hear them. This is great for users who might be quiet sometimes, but you don't want to constantly tinker with the volume sliders on their profile. When enabled, a Boost Threshold will appear, which you can adjust when to apply the threshold (when a user gets too quiet to hear). Default is Off. 
-> Note: This setting can be a bit buggy still. Please provide us feedback about using it! 
-
-### Advanced Settings
-We will only cover what changes with advanced settings and will not rehash anything that basic settings have already covered. 
 
 #### Quality
-Quality now because a basic bit-rate slider for your audio, but the same level of bit-rate tiers apply. Adjust based on your bit-rate needs!
+
+The Quality slider has seven tiers. Moving right raises the audio bitrate ceiling, which gives the encoder more room for detail but uses more bandwidth. Moving left saves bandwidth. Your connection, microphone, and room still matter.
+
+| Tier | Outgoing audio bitrate ceiling | Access |
+| --- | ---: | --- |
+| Minimum | 16 kbps | Free |
+| Low | 32 kbps | Free |
+| Moderate | 64 kbps | Free |
+| Standard | 96 kbps | Free |
+| High | 192 kbps | Premium |
+| Hi-Fi | 256 kbps | Premium |
+| Studio | 510 kbps | Premium |
+
+Default is **Standard (96 kbps)**. Premium tiers are subject to subscription availability.
+
+These are base ceilings. Grant FEC Headroom can raise the audio allowance during packet loss when you turn it on.
+
+In Basic Settings, Silence Detection (DTX) is on under the four Free Quality tiers. High, Hi-Fi, and Studio leave it off. Advanced Settings give you a separate DTX switch, which starts off. A runtime correction for older builds that still apply the Basic tier while the Advanced switch is Off is in progress.
 
 #### Processing
-Nothing changes with this section, and it remains the same as Basic Settings. Please reference above.
+
+* **Noise Cancellation** filters background noise so other people hear more of your voice and less of your room. It can also affect sounds you meant to send, such as music. Default is **On**.
+* **Echo Cancellation** reduces the sound from your speakers that your microphone picks up and sends back to everyone. Headphones help too. Default is **On**.
+* **Auto Gain Control** adjusts your microphone level as you move closer to or farther from it. This can keep your voice more even, but it can also lift background noise during quiet moments. Test it with your own mic and room. Default is **Off**.
+* **Input Noise Gate** blocks sound below the Gate Threshold you choose. Watch the input meter while you talk and while you are quiet, then set the threshold between those levels. A loud keyboard tap can still get through: the gate measures level, not whether a sound is speech. Default is **Off**.
+
+The threshold uses **dBFS**, or decibels relative to full scale. Its values are negative. A threshold closer to **0 dBFS** takes a louder sound to open the gate. One closer to **-80 dBFS** lets quieter sounds through. Auto Gain Control can change the level the gate sees, so test the two together.
+
+* **Boost Quiet Users** raises incoming audio when someone is too quiet to hear comfortably. When you turn it on, set the Boost Threshold for when the lift should start. This changes what you hear, not what your microphone sends. Default is **Off**.
+
+Boost Quiet Users may still be buggy. If it misbehaves, please tell us what happened and what device you were using.
+
+### Advanced Settings
+
+Advanced Settings keep the Basic controls above. Here is what they add.
+
+#### Quality
+
+The Quality slider still picks one of the seven tiers above. Each tier has its own bitrate ceiling. The controls below let you fine-tune how the client uses that tier. They do not turn the slider into an unlimited bitrate control.
+
+#### Processing
+
+The Processing controls work the same way as in [Basic Settings](#processing).
 
 #### Opus Codec
-Concord Voice leverages the famous opus codec for real-time audio streaming and processing. Here, you can find settings that tweak how its implemented.
 
-* Music Mode - This setting requires a subscription to active, as this mode enforces 'wide open' bit-rate and maximum quality on the client, and optimizes the client to pick up instruments and other sounds instead of just isolating the human voice. 
-* Adaptive Frame Size (AFS) - Frames are used to segment up your voice audio into consistent, or static, streams. When AFS is set to on, Concord Voice will constantly assess your device utilization and network conditions, then adjust the frame size from 20ms (10ms for subscribers) to 60ms depending on packet loss, latency, and bandwidth. Frames are essentially a bundle of audio samples that you generated by talking, packaged up and sent approximately every frame interval in milliseconds. The lower the size, the lower latency and slightly better quality (both with a diminishing return), but higher resource and bandwidth utilization due to more packets flying out of your system. Default is On.
-* Frame Size (ptime) - In conjunction with AFS, you can set frame size. If AFS is on, this is a preferred setting, and Concord Voice will do its best to maintain it. If AFS is off, this is a enforced setting, and it won't be changed.  Default is 20ms, whether or not AFS is on. 
-* Silence Detection (DTX) - When you fall silent for a period of time, instead of sending packets with no sound, Concord Voice will assess the silence and engage DTX, which lets other clients know you're still alive with a consistent heartbeat interval, but you're not transmitting any sound. This uses less bandwidth and can reduce resource utilization, but some users might find it has a small sub-second delay in reinitializing your mic when you speak again for the first time after it triggers, potentially causing the very first slice of your words to cut off. Default is On.
-* Mic Channel Mode - This setting applies how your microphone should broadcast, either in mono or stereo. Mono means that it is a single, unified audio channel, so when someone receives you speaking, it is applied equally to their left and right speakers (assuming most people have a simple stereo speaker or headset they use.) If you have a high quality microphone or multi-mic setup, you might have more than a single channel that your mic outputs to, thus, you can leverage Stereo instead, causing your voice to come in based on how the different channels perceived you, which can cause 'directionality' if its not balanced. Its recommended to keep this on Mono unless you have a specific use case. Default is Mono. 
+Concord Voice uses the [Opus audio codec](https://opus-codec.org/) for live audio. These settings affect how it packages and sends your microphone audio.
+
+* **Music Mode** is a Premium option for instruments and other sounds that voice processing might mistake for background noise. It bypasses noise cancellation, echo cancellation, and Auto Gain Control. Your selected Quality tier still sets the bitrate ceiling. Default is **Off**.
+* **Adaptive Frame Size (AFS)** lets WebRTC adjust audio packet duration during congestion. Shorter packets can reduce latency, but they add packet overhead. Larger packets use less overhead, but they add delay if a packet goes missing. Default is **On**.
+* **Frame Size (ptime)** sets packet duration when AFS is off. While AFS is on, this control is unavailable. Its **Default** choice follows your Quality tier: 60 ms for Minimum, 40 ms for Low, 20 ms for Moderate or Standard, and 10 ms for High, Hi-Fi, or Studio. Shorter choices may require Premium.
+* **Silence Detection (DTX)** lets Opus send fewer audio packets while you are silent. That saves bandwidth. Your microphone stays active, though the first sound after silence can have a brief transition artifact on some setups. The separate switch in Advanced Settings defaults to **Off**. Some older builds still apply the Basic tier's DTX choice despite that Off switch. The intended Advanced behavior is Off. In Basic Settings, the four Free Quality tiers turn DTX on as part of their preset.
+* **Mic Channel Mode** chooses Mono or Stereo. Mono sends one audio channel and works well for most headsets and desk mics. Stereo can help if your recording setup captures a useful left/right difference. The default follows your Quality tier: **Mono** under Standard, with Stereo on Hi-Fi and Studio unless you choose otherwise.
 
 #### Error Correction & Reliability
-* In-Line Forward Error Correction (FEC) - If you are on a questionable connection, there is a chance that your packets might be lost while streaming your audio. When this happens, you might cut off or come in garbled for the other users. FEC is a 'safety net' to help assist if this occurs, where every packet includes both your frame from now plus a lower-quality copy of the frame you just sent. If the frame you just sent is lost, the next incoming frame has a basic copy on it that the recipients' clients will do its best to reassemble coherently. This shifts your bit-rate to slightly to reduce the potential impact when there isn't much data on the frames you're sending or the frames you just sent. Users may want to turn this off if they have a reliable connection and want to have a minor reduction in their bandwidth, while also having a minor improvement in their audio quality to other users. This is because FEC takes up a little bit of that frame's room that it would have otherwise used for itself, reducing the total amount of 'data' that can stored, thus reducing quality. Default is On.
-* Grant FEC Headroom - If you want to maintain FEC as a safety net while minimizing the loss in audio quality, you can enable this feature to allow the Client to increase its bit-rate slightly to compensate for the additional size of the FEC's backup frame it appends to your current frame. This increase is only about a few kbps, so don't expect major improvements over disabled. Default is Off. 
-* NACK (Retransmission) - A more old-school form of preventing data loss which can cause voices to cutoff or garble, NACK resends packets that are lost when they are requested. This adds latency but can improve reliability more if FEC just isn't cutting it for your environment. Default is Off. 
 
-#### Transport 
-* Quality of Service for Audio - Quality of Service (QoS) is a way for your networks, orchestrated by your router, to prioritize specific kinds of traffic as a means of ensuring it gets there as quick as possible. This is vital for latency-sensitive applications, include real-time media like Concord Voice. There isn't a guaranteed way for us to let your router know we are important and are a real-time service, but we do tag our packets from the client following a network standard called [Differentiated Services Code Point (DSCP)](https://en.wikipedia.org/wiki/Differentiated_services) tags. These tags are essentially little hints that the client gives to your computer, which then passes those hints off to your network. Those hints are intended to say 'hey, I'm important and here's my special hall pass, can I go first?' It is fairly inconsistent if a router will accept this behavior or ignore it, and it is known that many internet service providers outright strip DSCP tags from traffic once it hits their boundary, but it none the less _could_ help so we included it. We use RFC's 2474, 2597, and 5127 to specify what kind of tag is applied base on three profiles: Low (DF), Default (AF41), and High (EF). Default is set to Default (AF41).
+* **In-Line Forward Error Correction (FEC)** gives Opus a chance to include recovery information for earlier audio when conditions call for it. Think of it as a safety net for a lost packet, not a second copy tucked into every packet. Recovery uses some bitrate and cannot fix every loss. Default is **On** in Advanced Settings.
+* **Grant FEC Headroom** can raise the audio bitrate ceiling when FEC is active and packet loss calls for recovery data. The increase depends on loss and the selected tier. It can reach up to 50% above that tier's base rate. Default is **Off**.
+* **NACK (Retransmission)** asks the server to resend missing audio packets. It can help on a lossy connection, but a resend takes time and may arrive too late for live speech. Default is **Off**.
 
-## Video Configuration 
-Video Configuration can be done in either a basic settings format, where we've preconfigured profiles for you to make things as simple as selecting a drop down, picking a toggle here and there, or advanced settings, where you gain maximum control over your video streams.
+#### Transport
+
+* **Quality of Service for Audio** asks WebRTC and your network to prioritize outgoing audio. The choices are Off, Low, Default, and High. Default is **Default**.
+
+The priority is a request, not a hall pass every router must honor. Your browser, operating system, router, or internet provider can ignore or change it. The app may show DSCP names such as AF41 or EF, but the codepoint that reaches the network can differ. If you want the technical background, [RFC 8837](https://www.rfc-editor.org/rfc/rfc8837.html) covers DSCP marking for WebRTC.
+
+## Video Configuration
+
+Basic Settings cover camera and screen-share defaults. Advanced Settings add controls for congestion, codec choice, bitrate, and transport. The limits below are the intended policy. A ceiling allows the encoder to send less when the picture is simple or the connection needs room to breathe. Current-build exceptions are called out below.
 
 ### Basic Settings
 
-#### Camera 
-* Camera Preset - Specifies the resolution and frames per second your camera streams at. Free users are limited to 720p at 60fps, while subscribed users can set up to 4k. 
-* Automatic Camera Bitrate - Concord Voice will adjust the bitrate based on your resolution, framerate, and codec encoding your camera stream. You can turn this off to manually adjust, tho changing this can have impact on performance and quality. Default is On. 
+#### Camera
+
+* **Camera Preset** sets the resolution and frame rate you aim to send. The Free policy allows up to **720p at 60 FPS** with a **2.5 Mbps** camera bitrate ceiling. The Premium policy allows native capture when your device supports it, with a **6 Mbps** ceiling. Native means what your device can capture. It does not promise 4K on every camera.
+* **Automatic Camera Bitrate** chooses a camera bitrate target from the resolution, frame rate, and codec. Turn it off to set your own value. The intended behavior is an upper limit, not a promise that every frame uses that much data. Account limits still apply. Default is **On**.
+
+**Status:** Client caps and server checks of observed camera traffic are in progress. Until that change ships, the manual value can act as an encoder start hint rather than a guaranteed cap. Do not rely on it as a hard limit in the current build.
 
 #### Screen Share
-* Resolution - Specifies the default resolution your screen shares will broadcast at.
-* Frame Rate - Specifies the default frames per second your computer will stream at the given resolution above. 
-> Note: Free users are limited to 1080p at 30fps, or 720p at 60fps. Subscribed users can stream at whatever their computer is capable of, up to a maximum bitrate. Streaming at a resolution or frame rate that exceeds the bitrate cap can result in degraded stream quality. Cap is designed to handle up to 4k at 60fps. 
 
-* Content Type - Concord voice will attempt to optimize the encoding process based on the type of content that is being streamed. Auto will attempt to guess the type of content based on the frequency of shifts, where Motion or Static optimize for their respective styles. Default is Auto. 
-Automatically tune into screen shares - When this setting is enabled and you join a voice channel with active screen shares ongoing, Concord Voice will automatically tune into all of them at join, so the streams will begin immediately for your viewing. You can still manually tune out of any and all streams once you join. Default is Off. 
+* **Resolution** sets the default resolution for a new screen share. Default is **Source**, within your account's limits.
+* **Frame Rate** sets the default frames per second (FPS) for a new share. Default is **30 FPS**.
 
-### Advanced Settings 
-We will only cover what changes with advanced settings and will not rehash anything that basic settings have already covered. 
-* Congestion Priority - Similar to Content Type, Concord Voice will attempt to prioritize either quality of stream of smoothness of stream under less-than-favorable conditions that limit your ability to have both. 
+The Free policy supports up to **1080p at 30 FPS** or **720p at 60 FPS**, with a **5 Mbps** screen-share bitrate ceiling. The Premium policy allows the display's native resolution and frame rate when available, with a **20 Mbps** ceiling. A high-resolution, high-frame-rate picture can still look rough when the connection or bitrate cap cannot carry enough detail.
+
+* **Content Type** tells the video encoder what kind of picture you expect. **Auto** leaves the choice to the encoder. **Motion** favors video and animation. **Detail** favors text, code, and sharp edges. You can choose a different type for an individual share. Default is **Auto**.
+* **Automatically tune in to screen shares** starts viewing available shares when you join a voice channel. Each share uses bandwidth and decoding work. You can stop viewing one you do not want. Default is **Off**.
+
+### Advanced Settings
+
+Advanced Settings keep the Basic controls above. Here is what they add.
+
+* **Congestion Priority** chooses what your camera preserves when the network struggles. **Balanced** lets WebRTC decide between resolution and frame rate. **Prefer Smooth Video** keeps frame rate by reducing resolution. **Prefer Sharp Details** keeps resolution by reducing frame rate. Default is **Balanced**.
 
 #### Codec & Hardware
-Under Codec & Hardware, you can view what active codecs are in use by your client and whether they are hardware or software, as well as all available ones your client can use. These are based on your host, and will change device from device. 
 
-* Enable HDR - Enforces whether Concord Voice will prioritize codecs with HDR support or not. When on, if your available codecs that support HDR are software-based and you have Hardware Acceleration turned on, HDR will override Hardware Acceleration and prefer the first available HDR-capable codec to stream with, ignoring you non-HDR codecs that can be done. If your device does not support HDR, this setting will be disabled. Defaults to Off.
-> Note: If Concord Voice detects you have HDR capability, it will always attempt to prioritize HDR-supported codecs for streaming. Users who do not support HDR but are tuned into an HDR stream will automatically have their streams downscaled to SDR, with no need for intervention. Vice-versa, users with HDR tuned into an SDR stream can have their streams upscaled, but not always, by their operating system, which can cause contrast issues. 
- 
-* Video Codec - Allows you to set a preference as to which codec your system will use. By Default, Concord Voice has a prioritization schedule of AV1 > VP9 > AVC/H.264 > VP8. If you have Hardware Acceleration turned on, it will default to Hardware first and exhaust that order before reverting to Software and restarting the order of prioritization. We have plans to support more codecs in the future. Default is set to Auto. 
-> Note: Even if you set a preferred codec, Concord Voice will prioritize the 'codec floor', which means that your preference will be honored if all users can accept it, however, if a user does not support your codec (meaning they can't decode your streams) your client will automatically check the codec floor for the next best available codec and begin streaming via that codec instead. 
+This area shows the codecs your device can use and, when available, whether the active outbound path uses hardware or software encoding. The list can change with your device, browser, and call.
 
-* Support SVC - Scalable Video Coding (SVC) is a technique where your device will take a single stream, encoded at full quality, then break it into smaller parts using what are essentially 'bookmarks' in each frame. When those reach the server, the server understands the different bookmarks (even tho it can't see the frame itself because it is encrypted), which then a user who tunes in has their client negotiate a quality level. If that client doesn't want the full quality for whatever reason, they can choose to subscribe to only bookmark 1 or bookmarks 1 and 2, leaving bookmark 3 alone. This allows them to receive a lesser quality stream, reducing decoding burden and bandwidth consumption for that client, while having little impact on the streaming user as it is only having to deal with a single stream. Default is On. 
-> Note: Its highly recommended to keep this option enabled to improve performance for yourself and everyone when you are streaming an SVC-supported codec like AV1 or VP9. 
+* **Enable HDR** admits HDR-capable codecs to the set Concord Voice may choose. Turning it off excludes those profiles. It does not force your camera or screen share to produce an HDR picture. Default is **Off**.
+* **Prioritize HDR Codecs** moves eligible HDR codecs ahead of hardware acceleration when Video Codec is set to Auto. For example, an eligible software HDR codec can rank ahead of a hardware SDR codec. This setting has no effect while Enable HDR is off. Default is **Off**.
 
-* Support Simulcast - Similar to SVC, Simulcast also provides layers in which users can negotiate with the server, however, it is more costly, as it uses a more brute force method of encoding three simultaneous streams at three layers of quality. While it doesn't equate to three-times the impact, it can still add more overhead and resource utilization compared to SVC. However, it does still improve user experience for all participants tuning in, as it allows them to still negotiate a quality level that best suits them. Recommended for most on modern hardware to keep on, but older generations, roughly anything older than 2018, is subject to testing. It's also important to note that Simulcast is only applied to H.264 and VP8 codecs, which are a lower scheduling priority than AV1 and VP9 (the two of which are extraordinarily common on today's hardware). AV1 and VP9 use SVC, which is far more efficient for everyone. Default is On. 
-* Hardware Acceleration - When enabled, allows Concord Voice to use hardware like your GPU, or graphics card, to improve encoding and decoding operations for video streams, which are far more efficient than software based ones that leverage your CPU instead. Highly recommended to keep on. Default is On. 
+**Status:** Enable HDR and Prioritize HDR Codecs are planned as separate controls. Neither an HDR-capable display nor an eligible codec proves that the outbound stream is HDR. We have not verified an automatic HDR-to-SDR conversion path for viewers without HDR, so there is no conversion promise here.
 
-#### Bandwidth 
-* Automatic Bandwidth - Allows Concord Voice to automatically set the bandwidth of your video streams, which are based on your resolution, frame rate, and codec combination. The tooltip below references what to generally expect on bandwidth utilization based on those settings. Turning this off will allow you to set your own bitrate, up to a maximum of 5 Mbps for Free Users. 
-> Note: While you may increase your bitrate higher than the recommendation, it may or may not result in any noticeable difference, but could impact your performance. Likewise, setting it too low can drastically alter stream quality. It's recommended to increase or decrease the resolution and/or frame rate before adjusting bitrate in either direction as a means to control quality and performance. 
+* **Video Codec** sets a preference, or you can leave it on **Auto**. Concord Voice considers compatible AV1, VP9, H.264, and VP8 profiles, along with your HDR and hardware preferences. The call's codec floor and the other participants' support can override your preference. Default is **Auto**.
+* **Support SVC** allows Scalable Video Coding for AV1 or VP9 when the call supports it. SVC can put a base layer and enhancement layers into one encoded stream. Think of steps on a ladder: a viewer can receive only the steps their connection and device can handle. Turning the switch on allows layered video. It does not force layers in every call. Default is **On**.
+* **Support Simulcast** allows up to three quality versions of the same video for H.264 or VP8 when the call permits layers. A viewer can get a version that fits their connection. Sending several versions asks more of your device than a single stream. Default is **On**.
+* **Hardware Acceleration** tells Concord Voice to prefer a supported hardware encoder, such as one on your GPU. It can fall back to software when needed. Active outbound WebRTC stats show which path the call actually uses. Restart Concord Voice after changing this setting. Default is **On**.
 
-#### Transport 
-* Quality of Service for Camera/Screen Share - Quality of Service (QoS) is a way for your networks, orchestrated by your router, to prioritize specific kinds of traffic as a means of ensuring it gets there as quick as possible. This is vital for latency-sensitive applications, include real-time media like Concord Voice. There isn't a guaranteed way for us to let your router know we are important and are a real-time service, but we do tag our packets from the client following a network standard called [Differentiated Services Code Point (DSCP)](https://en.wikipedia.org/wiki/Differentiated_services) tags. These tags are essentially little hints that the client gives to your computer, which then passes those hints off to your network. Those hints are intended to say 'hey, I'm important and here's my special hall pass, can I go first?' It is fairly inconsistent if a router will accept this behavior or ignore it, and it is known that many internet service providers outright strip DSCP tags from traffic once it hits their boundary, but it none the less _could_ help so we included it. We use RFC's 2474, 2597, and 5127 to specify what kind of tag is applied base on three profiles: Low (DF), Default (AF43/AF42), and High (EF). Default is set to Default (AF43/AF42).
+#### Bandwidth
+
+* **Automatic Bitrate** estimates a screen-share bitrate cap from your resolution, frame rate, and codec. Turn it off to set a manual **Screen Share Cap**. The account ceiling still applies: **5 Mbps** for Free or **20 Mbps** for Premium. A cap can change an active share. Changes to its default Resolution, Frame Rate, or Content Type take effect on the next share. Default is **On**.
+
+**Status:** Client caps and server checks of observed audio, camera, and screen-share traffic are in progress. A cap is a maximum, not a fixed send rate. WebRTC can send less when content or congestion calls for it. These controls cannot promise that a hostile client never sends a brief over-limit burst.
+
+#### Transport
+
+* **Quality of Service for Camera** asks WebRTC and your network to prioritize outgoing camera video. Default is **Default**.
+* **Quality of Service for Screen Share** makes the same request for outgoing screen-share video. Default is **Default**.
+
+Each control offers Off, Low, Default, and High. As with audio QoS, these are priority hints. A router or internet provider may ignore or change them, so the DSCP names shown in the app are not a guarantee of the marks on the wire. The hall pass still needs someone at the door to honor it.

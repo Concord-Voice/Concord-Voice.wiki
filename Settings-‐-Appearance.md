@@ -1,81 +1,92 @@
-# Appearance
-The Appearance settings page is where users can customize the look of Concord Voice's application, including colors and fonts. 
+Appearance is where you make Concord Voice look and behave the way you like.
 
-# Live Preview
-This space is for users to actively see the changes and appearance of the client based on the settings you select below.
+## Live Preview
 
-# Color Scheme
-Concord Voice ships with fifteen (15) + one (1) custom color scheme options. 
+See how your changes will look as you choose the settings below.
+
+## Color Scheme
+
+Choose a color scheme or make your own.
 
 Default is Concord Voice.
-<img width="1722" height="358" alt="image" src="https://github.com/user-attachments/assets/b5e1a443-ba57-42f5-8220-e795f133eff9" />
 
-# Theme
-In addition to scheme, you can select theme. This is simply Light Mode, Dark Mode, and follow the System Preference. 
+<img width="1722" height="358" alt="Color Scheme options in Appearance settings" src="https://github.com/user-attachments/assets/b5e1a443-ba57-42f5-8220-e795f133eff9" />
+
+## Theme
+
+Choose Light Mode, Dark Mode, or follow your system preference. Theme controls light and dark appearance. Color Scheme controls the palette.
 
 Default is Dark Mode.
 
-# Application Font 
-This section allows users to choose between two options with selecting fonts, or the way text appears. The highlighted font will show the one currently selected, while 'Active with the current theme' is the currently applied. This is most prominent when you select Scheme Default, which will notate when a font family changes per Scheme.
+## Application Font
 
-## One Font
-One Font specifies a single, global font system. 
+Choose one font for the whole app or different fonts for each area. The selected font is highlighted. “Active with the current theme” tells you which font is applied now.
 
-<img width="1966" height="1948" alt="image" src="https://github.com/user-attachments/assets/cf8160aa-a116-4e05-8819-740f6a67177d" />
+### One Font
 
-* By Default, Scheme Default is set. This means that if you change your theme, certain themes come with dedicated font packs. One such option is the Color Scheme 'Agency'. 
-* Concord Voice Default applies the default theme used in most places of the client, except for certain schemes. 
-* System Default applies the default fonts provided by the host operating system. 
-* [OpenDyslexic](https://opendyslexic.org/) is a font created by [Abbie Gonzalez](https://abbiegonzalez.com/) to provide a more accessible font for users who live with Dyslexia. This is not the same as applying the Dyslexia support option under Accessibility settings, as it does not globally apply it like Accessibility does. 
-* Other Fonts may be packaged in the client, based on licensing and availability. These are there for users to use at their preference. 
+One Font applies a single font choice throughout the app.
 
-## Font by Area
-In contrast to One Font, Font by Area allows users to fine tune which fonts apply to what areas of the client. The same options for each font area will appear as they did under One Font. 
+<img width="1966" height="1948" alt="One Font choices in Appearance settings" src="https://github.com/user-attachments/assets/cf8160aa-a116-4e05-8819-740f6a67177d" />
 
-By Default, Messages, Headings, and Navigation are set to 'Match Interface', while Interface is set to 'Scheme Default'.
+* **Scheme Default** uses the font chosen by your color scheme. Some schemes, such as Agency, include their own font. This is the default choice.
+* **Concord Voice Default** uses Concord Voice's standard font in most places.
+* **System Default** uses fonts supplied by your operating system.
+* **[OpenDyslexic](https://opendyslexic.org/)**, created by [Abbie Gonzalez](https://abbiegonzalez.com/), is designed for readers with dyslexia. If it helps you, choose it here. The Accessibility setting can apply dyslexia support more broadly.
+* **Other Fonts** may be included as licensing and availability allow. Choose what works for you.
 
-<img width="1898" height="2146" alt="image" src="https://github.com/user-attachments/assets/b31edb86-5e32-4a79-b68a-4feb3c7d0852" />
+### Font by Area
 
-* Messages - Chats, direct messages, and voice UI text areas
-* Headings - Titles, section headers, and buttons.
-* Navigation - The server bar, folders, and left and right sidebar spaces
-* Interface - Settings, labels, and everything else. 
+Font by Area lets you fine-tune the font in different parts of the app. Each area offers the same font choices as One Font.
 
-## Font Size
-Font size is a simple, quick access toggle to change the size of the font on a simple scale. It is a percentage change that applies to all text globally. Default is 'Default'. 
+By default, Messages, Headings, and Navigation use Match Interface, while Interface uses Scheme Default.
 
-<img width="1912" height="166" alt="image" src="https://github.com/user-attachments/assets/58f0f6d2-3e64-46ff-b123-7d467582c6e9" />
+<img width="1898" height="2146" alt="Font by Area choices for messages, headings, navigation, and interface" src="https://github.com/user-attachments/assets/b31edb86-5e32-4a79-b68a-4feb3c7d0852" />
 
-# Layout
+* **Messages** - Chats, direct messages, and voice UI text.
+* **Headings** - Titles, section headings, and buttons.
+* **Navigation** - The server bar, folders, and sidebars.
+* **Interface** - Settings, labels, and everything else.
 
-<img width="2022" height="460" alt="image" src="https://github.com/user-attachments/assets/db84ad0f-3277-4550-8815-3036df1b21ff" />
+### Font Size
 
+Font Size changes text across the app by a percentage. Default is Default.
 
-## Lock Interface
-This allows users to enforce the current sizes of the following UI elements to prevent accidental resizing and pin-toggling. It is a local-only setting and will not apply to clients on other systems.
+<img width="1912" height="166" alt="Font Size control in Appearance settings" src="https://github.com/user-attachments/assets/58f0f6d2-3e64-46ff-b123-7d467582c6e9" />
 
-Default is Off.
+## Layout
 
-* Left and Right Sidebars
-* Server Bar
-* Folder Bar
+<img width="2022" height="460" alt="Layout controls for sidebars, server bar, and folder bar" src="https://github.com/user-attachments/assets/db84ad0f-3277-4550-8815-3036df1b21ff" />
 
-## User separate DM and server sidebar layouts
-When you move the left and right sidebars, or pin or unpin them, that behavior is shared in the Direct Messages and Server interfaces. When you toggle this setting on, it allows your client to persist different sizes and pin states for the left and right sidebars for when you're in Direct Messages and in Servers. 
+### Lock Interface
+
+Keep the current sizes and pin states of the areas below, so an accidental drag or click cannot change them. This setting is local to the device you are using.
 
 Default is Off.
 
-# Client Behavior
-This area is to have the client determine how to act when you select the Close [X] and Minimize [-] buttons located in the top bar of the application (Windows on the right, MacOS on the left, Linux depends on the flavor). When you select one option, it will lock-out and prevent the other setting to take that option. 
+* Left and right sidebars
+* Server bar
+* Folder bar
 
-<img width="2014" height="950" alt="image" src="https://github.com/user-attachments/assets/786d8cc0-4dfb-4c5d-8b42-5d639c0219e4" />
+### Use separate DM and server sidebar layouts
 
-## To Tray
-When you want the client to close it's Window but persist in the background, living in a tray icon when a user wants to bring it back to front in a window. 
+Turn this on to keep different sidebar widths and pin states for direct messages (DMs) and servers.
 
-Default is Close [X]
+Default is Off.
 
-## To Toolbar
-When you want to keep the client Window open but minimized and out of the way. 
+## Client Behavior
 
-Default is Minimized [-]
+Choose what Close [X] and Minimize [-] do. You can send the app to the system tray, minimize its window, or quit when Close is not assigned elsewhere. The same destination cannot be assigned to both buttons. On Windows, these buttons are usually on the right. On macOS, they are on the left. Linux placement depends on your desktop.
+
+<img width="2014" height="950" alt="Close and Minimize destination choices in Client Behavior" src="https://github.com/user-attachments/assets/786d8cc0-4dfb-4c5d-8b42-5d639c0219e4" />
+
+### To Tray
+
+Hide the window while Concord Voice keeps running in the system tray. Select its tray icon to bring the window back.
+
+Default is Close [X].
+
+### To Toolbar
+
+Minimize the window to your operating system's usual minimized-window location. Concord Voice keeps running, and you can restore its window when you need it.
+
+Default is Minimize [-].
