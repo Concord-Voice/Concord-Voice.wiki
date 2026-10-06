@@ -68,7 +68,8 @@ Think of this as the reset handle for your GIF history. Concord Voice uses it to
 
 ### Search Visibility
 
-Turn on Username search if you want others to find you by username. The Email and Phone number switches do not make accounts searchable. Search Visibility does not override Who Can Send You Friend Requests.
+Turn on Username search if you want others to find you by username. 
+> Note: The Email and Phone number switches do not make accounts searchable at this time. Search Visibility does not override Who Can Send You Friend Requests.
 
 ## Rich Presence
 
@@ -124,19 +125,21 @@ Allow this to share an application or your screen in a voice call.
 
 Allow this to get desktop alerts for messages and incoming calls.
 
-## Multifactor Authentication
+## Multi-factor Authentication
 
-Multifactor authentication (MFA) adds another check when you sign in or perform a sensitive action. You can choose from these methods:
+Multi-factor authentication (MFA) adds another check when you sign in or perform a sensitive action. You can choose from these methods:
 
-* **Hardware key** - A physical security key you have with you. It may ask for a PIN or another local check.
+* **Hardware key** - A physical security key you have with you. It may ask for a PIN, biometrics, or another local check.
 * **Platform authenticator** - A built-in passkey method supplied by your device or operating system. It may ask for a PIN or biometric check.
-* **Authenticator app** - An app that generates a time-based one-time password, usually a new code every 30 seconds. Scan the QR code during setup, then use the current code when you sign in. Save your backup codes somewhere safe in case you lose access to the app.
+* **Authenticator app** - An app that generates a time-based one-time password (commonly referred to as TOTP), usually a new code every 30 seconds. Scan the QR code during setup, or copy-and-paste the key directory into your app, then use the current code when you sign in. Save your backup codes somewhere safe in case you lose access to the app.
 * **Email** - A weaker option than a security key or authenticator app. Concord Voice requires a stronger method before you can activate email codes.
 
 ### Email Additional Settings
 
 * **Recovery only** - Use email codes for account recovery, not ordinary sign-in or sensitive actions.
 * **Backup Email** - Set another email address for account recovery if you lose access to the address on your account.
+
+> SMS functionality is currently not available at this time. Mainly, lots of regulations tied to text messaging protections and laws that prevent spam, and they differ from country-to-country.
 
 ### Recovery Key
 
@@ -160,7 +163,7 @@ Default is Off.
 
 * **Require SSO for sign-in** - When on, you must sign in through the linked SSO provider rather than with a password.
 
-Default is On if you created the account with Google or Apple. Otherwise, it is Off.
+Default is On if you created your Concord Voice account with Google or Apple. Otherwise, it is Off.
 
 ## Active Sessions
 
@@ -168,8 +171,10 @@ Review devices that are signed in to your account. Revoke a session you do not r
 
 ### Session Revocation
 
-* **Secure** - Concord Voice asks you to authenticate when you revoke sessions under certain circumstances.
-* **Simple** - Authenticate once, then manage sessions without repeating the check for a short period.
+* **Secure** - Concord Voice asks you to authenticate when you revoke sessions under certain circumstances to reduce account takeover risk.
+* **Simple** - Authenticate once, then manage sessions without repeating the check for a short period, which is slightly less protective but still can reduce risk of account takeovers.
+
+> Note: If you revoke your currently active session, Concord Voice will immediately sign you out, requiring you to login again.
 
 ### Revoke All Sessions
 
