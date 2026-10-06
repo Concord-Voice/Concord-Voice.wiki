@@ -39,7 +39,7 @@ This controls incoming requests. You can still send a request to someone whose s
 
 ### Require Authentication before purging
 
-When this is on, Concord Voice asks you to authenticate before you bulk-purge your messages in DMs, group chats, or servers where you have purge permission. A separate safety limit slows repeated single-message deletes: after 15 in 30 seconds or 100 in 24 hours, confirm with multifactor authentication (MFA) or wait for the window to end.
+When this is on, Concord Voice asks you to authenticate before bulk-purging messages in a DM or group chat. Repeated single-message deletes and large self-purges in servers can also trigger an identity check before more messages are deleted. Depending on your account and the server's rules, that check may use multifactor authentication (MFA) or your password.
 
 Default is On.
 

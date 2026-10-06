@@ -38,7 +38,7 @@ The Quality slider has seven tiers. Moving right raises the audio bitrate ceilin
 
 Default is **Standard (96 kbps)**. Your plan determines which tiers you can select.
 
-These are base ceilings. Grant FEC Headroom can raise the audio allowance during packet loss when you turn it on.
+These are base ceilings. When a tier uses FEC, Grant FEC Headroom can raise the audio allowance during packet loss. Advanced Settings let you control it directly.
 
 In Basic Settings, the Minimum, Low, Moderate, and Standard presets use Silence Detection (DTX). High, Hi-Fi, and Studio leave it off.
 
@@ -73,7 +73,7 @@ Concord Voice uses the [Opus audio codec](https://opus-codec.org/) for live audi
 * **Adaptive Frame Size (AFS)** lets WebRTC adjust audio packet duration during congestion. Shorter packets can reduce latency, but they add packet overhead. Larger packets use less overhead, but they add delay if a packet goes missing.
 * **Frame Size (ptime)** sets packet duration when AFS is off. While AFS is on, this control is unavailable. Its **Default** choice follows your Quality tier: 60 ms for Minimum, 40 ms for Low, 20 ms for Moderate or Standard, and 10 ms for High, Hi-Fi, or Studio. Shorter choices may require Premium.
 * **Silence Detection (DTX)** lets Opus send fewer audio packets while you are silent. That saves bandwidth. Your microphone stays active, though the first sound after silence can have a brief transition artifact on some setups. In Basic Settings, the Quality preset also controls DTX.
-* **Mic Channel Mode** chooses Mono or Stereo. Mono sends one audio channel and works well for most headsets and desk mics. Stereo can help if your recording setup captures a useful left/right difference. The default follows your Quality tier: **Mono** under Standard, with Stereo on Hi-Fi and Studio unless you choose otherwise.
+* **Mic Channel Mode** chooses Mono or Stereo. Mono sends one audio channel and works well for most headsets and desk mics. Stereo can help if your recording setup captures a useful left/right difference. The default follows your Quality tier: **Mono** from Minimum through High, then **Stereo** for Hi-Fi and Studio, unless you choose otherwise.
 
 #### Error Correction & Reliability
 
@@ -95,8 +95,8 @@ Basic Settings cover camera and screen share. Advanced Settings add controls for
 
 #### Camera
 
-* **Camera Preset** sets the resolution and frame rate you aim to send. Available choices depend on your device and account.
-* **Automatic Camera Bitrate** selects a starting bitrate from your camera preset. Turn it off to enter your own starting value. WebRTC can adjust the actual bitrate as the call and network change. Default is **On**.
+* **Camera Preset** sets the resolution and frame rate you aim to send. Your plan determines which presets you can select, and your camera determines what it can capture.
+* **Automatic Camera Bitrate** chooses a starting bitrate based on your camera preset. Turn it off to adjust that starting target. Your camera bitrate can change during the call. Default is **On**.
 
 #### Screen Share
 

@@ -28,17 +28,17 @@ One Font applies a single font choice throughout the app.
 
 <img width="1966" height="1948" alt="One Font choices in Appearance settings" src="https://github.com/user-attachments/assets/cf8160aa-a116-4e05-8819-740f6a67177d" />
 
-* **Scheme Default** uses the font chosen by your color scheme. Some schemes, such as Agency, include their own font. This is the default choice.
+* **Theme Default** follows the font bundled with your color scheme when it has one, such as Agency. Otherwise, it uses Concord Voice's standard font. This is the default choice.
 * **Concord Voice Default** uses Concord Voice's standard font in most places.
 * **System Default** uses fonts supplied by your operating system.
 * **[OpenDyslexic](https://opendyslexic.org/)**, created by [Abbie Gonzalez](https://abbiegonzalez.com/), is designed for readers with dyslexia. If it helps you, choose it here. The Accessibility setting can apply dyslexia support more broadly.
-* **Other Fonts** may be included as licensing and availability allow. Choose what works for you.
+* **Other fonts** include Inter, Lexend, Lato, and Atkinson Hyperlegible Next. Choose what works for you.
 
 ### Font by Area
 
 Font by Area lets you fine-tune the font in different parts of the app. Each area offers the same font choices as One Font.
 
-By default, Messages, Headings, and Navigation use Match Interface, while Interface uses Scheme Default.
+By default, Messages, Headings, and Navigation use Match Interface, while Interface uses Theme Default.
 
 <img width="1898" height="2146" alt="Font by Area choices for messages, headings, navigation, and interface" src="https://github.com/user-attachments/assets/b31edb86-5e32-4a79-b68a-4feb3c7d0852" />
 
@@ -49,7 +49,7 @@ By default, Messages, Headings, and Navigation use Match Interface, while Interf
 
 ### Font Size
 
-Font Size changes text across the app by a percentage. Default is Default.
+Choose Small, Default, or Large for text across the app. The default choice is Default.
 
 <img width="1912" height="166" alt="Font Size control in Appearance settings" src="https://github.com/user-attachments/assets/58f0f6d2-3e64-46ff-b123-7d467582c6e9" />
 
