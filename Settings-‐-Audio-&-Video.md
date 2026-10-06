@@ -14,7 +14,7 @@ Output is the speakers, headphones, or earbuds you hear. Default is **System Def
 
 ### Camera
 
-Camera is the video other people see when you turn it on (astral projections may vary). Default is **System Default**.
+Camera is the video other people see when you turn it on, like a webcam (astral projections may vary). Default is **System Default**.
 
 ## Audio Configuration
 
@@ -83,7 +83,7 @@ Concord Voice uses the [Opus audio codec](https://opus-codec.org/) for live audi
 #### Transport
 
 * **Quality of Service for Audio** asks WebRTC and your network to prioritize outgoing audio. The choices are Off, Low, Default, and High. Default is **Default**.
-> The priority is a request, not a hall pass every router must honor. Your browser, operating system, router, or internet provider can ignore or change it. The app may show DSCP names such as AF41 or EF, but the codepoint that reaches the network can differ. If you want the technical background, [RFC 8837](https://www.rfc-editor.org/rfc/rfc8837.html) covers DSCP marking for WebRTC.
+> The priority is a request, not a hall pass every router must honor. Your operating system, router, or internet service provider (ISP) can ignore or change it. The app may show names from something called [differentiated services code point](https://en.wikipedia.org/wiki/Differentiated_services), or DSCP, such as AF41 or EF, but the codepoint that reaches the network can differ. If you want the technical background, [RFC 8837](https://www.rfc-editor.org/rfc/rfc8837.html) covers DSCP marking for WebRTC.
 
 ## Video Configuration
 
