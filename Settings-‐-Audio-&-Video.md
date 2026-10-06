@@ -48,8 +48,7 @@ In Basic Settings, the Minimum, Low, Moderate, and Standard presets use Silence 
 * **Echo Cancellation** reduces the sound from your speakers that your microphone picks up and sends back to everyone. Headphones help too. Default is **On**.
 * **Auto Gain Control** adjusts your microphone level as you move closer to or farther from it. This can keep your voice more even, but it can also lift background noise during quiet moments. Test it with your own mic and room.
 * **Input Noise Gate** blocks sound below the Gate Threshold you choose. Watch the input meter while you talk and while you are quiet, then set the threshold between those levels. A loud keyboard tap can still get through: the gate measures level, not whether a sound is speech. Default is **Off**.
-
-The threshold uses **dBFS**, or decibels relative to full scale. Its values are negative. A threshold closer to **0 dBFS** takes a louder sound to open the gate. One closer to **-80 dBFS** lets quieter sounds through. Auto Gain Control can change the level the gate sees, so test the two together.
+>The threshold uses **dBFS**, or decibels relative to full scale. Its values are negative. A threshold closer to **0 dBFS** takes a louder sound to open the gate. One closer to **-80 dBFS** lets quieter sounds through. Auto Gain Control can change the level the gate sees, so test the two together.
 
 * **Boost Quiet Users** raises incoming audio when someone is too quiet to hear comfortably. When you turn it on, set the Boost Threshold for when the lift should start. This changes what you hear, not what your microphone sends. Default is **Off**.
 
@@ -84,8 +83,7 @@ Concord Voice uses the [Opus audio codec](https://opus-codec.org/) for live audi
 #### Transport
 
 * **Quality of Service for Audio** asks WebRTC and your network to prioritize outgoing audio. The choices are Off, Low, Default, and High. Default is **Default**.
-
-The priority is a request, not a hall pass every router must honor. Your browser, operating system, router, or internet provider can ignore or change it. The app may show DSCP names such as AF41 or EF, but the codepoint that reaches the network can differ. If you want the technical background, [RFC 8837](https://www.rfc-editor.org/rfc/rfc8837.html) covers DSCP marking for WebRTC.
+> The priority is a request, not a hall pass every router must honor. Your browser, operating system, router, or internet provider can ignore or change it. The app may show DSCP names such as AF41 or EF, but the codepoint that reaches the network can differ. If you want the technical background, [RFC 8837](https://www.rfc-editor.org/rfc/rfc8837.html) covers DSCP marking for WebRTC.
 
 ## Video Configuration
 
@@ -102,8 +100,7 @@ Basic Settings cover camera and screen share. Advanced Settings add controls for
 
 * **Resolution** sets the default resolution for a new screen share. Default is **Source**, within your account's limits.
 * **Frame Rate** sets the default frames per second (FPS) for a new share. Default is **30 FPS**.
-
-Available screen-share resolutions and frame rates depend on your display and account. A high-resolution, high-frame-rate picture can still look rough when the connection cannot carry enough detail.
+> Available screen-share resolutions and frame rates depend on your display and account. A high-resolution, high-frame-rate picture can still look rough when the connection cannot carry enough detail.
 
 * **Content Type** tells the video encoder what kind of picture you expect. **Auto** leaves the choice to the encoder. **Motion** favors video and animation. **Detail** favors text, code, and sharp edges. You can choose a different type for an individual share. Default is **Auto**.
 * **Automatically tune in to screen shares** starts viewing available shares when you join a voice channel. Each share uses bandwidth and decoding work. You can stop viewing one you do not want. Default is **Off**.
@@ -132,5 +129,4 @@ This area shows the codecs your device can use and, when available, whether the 
 
 * **Quality of Service for Camera** asks WebRTC and your network to prioritize outgoing camera video. Default is **Default**.
 * **Quality of Service for Screen Share** makes the same request for outgoing screen-share video. Default is **Default**.
-
-Each control offers Off, Low, Default, and High. As with audio QoS, these are priority hints. A router or internet provider may ignore or change them, so the DSCP names shown in the app are not a guarantee of the marks on the wire. The hall pass still needs someone at the door to honor it.
+> Each control offers Off, Low, Default, and High. As with audio QoS, these are priority hints. A router or internet provider may ignore or change them, so the DSCP names shown in the app are not a guarantee of the marks on the wire. The hall pass still needs someone at the door to honor it.
