@@ -6,7 +6,7 @@ Self-hosting instructions and more client walkthroughs are in progress. Here is 
 
 ```
 TODO:
-- Self-Hosted Instruction section
+- Self-hosting instructions
 -- Requirements
 -- Deployment checklist
 -- Bring your own S3 (BYOS3)
@@ -14,7 +14,7 @@ TODO:
 -- Hardening and security
 -- User Safety
 - Finish Client Settings sections
-- Interface walk-through
+- Interface walkthrough
 - Best Practices, Tips, Tricks
 -- Securing your account
 ```
