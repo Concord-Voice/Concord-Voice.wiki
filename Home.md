@@ -1,6 +1,8 @@
-Welcome to the Concord-Voice wiki!
+Welcome to the Concord Voice Wiki!
 
-This area of the repo is dedicated to details on our clients and self-hosting materials and documentation.
+Start with [Settings](https://github.com/Concord-Voice/Concord-Voice/wiki/Settings) for a tour of the desktop client. The six published settings guides cover [Appearance](https://github.com/Concord-Voice/Concord-Voice/wiki/Settings-%E2%80%90-Appearance), [Privacy & Security](https://github.com/Concord-Voice/Concord-Voice/wiki/Settings-%E2%80%90-Privacy-%26-Security), [Account](https://github.com/Concord-Voice/Concord-Voice/wiki/Settings-%E2%80%90-Account), [Subscriptions](https://github.com/Concord-Voice/Concord-Voice/wiki/Settings-%E2%80%90-Subscriptions), [Notifications](https://github.com/Concord-Voice/Concord-Voice/wiki/Settings-%E2%80%90-Notifications), and [Audio & Video](https://github.com/Concord-Voice/Concord-Voice/wiki/Settings-%E2%80%90-Audio-%26-Video).
+
+Self-hosting instructions and more client walkthroughs are in progress. Here is the working list, so you can see what is still on the bench:
 
 ```
 TODO:
