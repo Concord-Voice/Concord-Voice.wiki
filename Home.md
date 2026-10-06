@@ -2,7 +2,8 @@ Welcome to the Concord-Voice wiki!
 
 This area of the repo is dedicated to details on our clients and self-hosting materials and documentation.
 
-```TODO:
+```
+TODO:
 - Self-Hosted Instruction section
 -- Requirements
 -- Deployment checklist
@@ -13,4 +14,5 @@ This area of the repo is dedicated to details on our clients and self-hosting ma
 - Finish Client Settings sections
 - Interface walk-through
 - Best Practices, Tips, Tricks
--- Securing your account```
+-- Securing your account
+```
