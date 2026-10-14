@@ -1,5 +1,8 @@
 These settings are the real meat and potatoes of Concord Voice. Choose your devices, set the quality of the audio and video you send, and fine-tune the controls if you want more than a few presets. Boost Quiet Users is the exception: it adjusts audio you hear from other people.
 
+Open **Settings → Audio & Video** to find these controls.
+If the operating system blocks a device, review [About & Updates → System Permissions](https://github.com/Concord-Voice/Concord-Voice/wiki/Settings-%E2%80%90-About-%26-Updates#system-permissions).
+
 ## Device Configuration
 
 Choose the devices you want to use. If a test or preview control is available for a device, use it before a call. It is much easier to fix a silent mic here than while everyone is waiting for you to say something.

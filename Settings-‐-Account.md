@@ -1,4 +1,4 @@
-Here you can change your account settings and choose what other people see on your profile.
+Use Account to edit your profile, review subscription access, and choose your age-access preference.
 
 ## Profile Information
 
@@ -12,11 +12,12 @@ Your banner is the wide image across the top of your profile. Free accounts can 
 
 ### Username
 
-Your username is the stable name people use to identify you. A cooldown applies after you change it; your account shows when you can change it again. Your display name gives you something you can change in the meantime.
+Your username is the stable name people use to identify you. A cooldown applies after you change it. Your account shows when you can change it again. Your display name gives you something you can change in the meantime.
 
 #### Why time-gate and limit username changes?
 
-A cooldown makes rapid impersonation harder by limiting how often someone can switch usernames. It is one layer in a broader abuse-prevention system.
+A cooldown limits how often someone can switch usernames, which makes rapid impersonation harder.
+It is one layer in a broader abuse-prevention system.
 
 ### Display Name
 
@@ -32,13 +33,32 @@ A way to connect to people off-platform. You can share links to your social medi
 
 > These links are not vetted, so please use them at your own risk. If something doesn't look familiar or trustworthy, don't click it!
 
-## Change Password
+## Subscription
 
-Enter your current password and your new password twice to change it.
+Open **Settings → Account → Subscription** to review your current access in one compact summary.
+The summary shows confirmed access, such as Sonic or Supersonic, and any available status details.
+If the client cannot confirm your access, use **Retry**. A failed read does not confirm a new plan.
+
+### View benefits
+
+Open **View benefits** to see the available features. Close it when you only need the summary.
+
+### Redeem a code
+
+If you have a code from Concord Voice, enter it under **Redeem a code**.
+Submit the code and check the result before assuming your access changed.
+
+### Compare planned options
+
+**Compare planned options** opens the [product comparison page](https://concordvoice.com/compare/).
+Paid subscriptions are planned. Options and prices may change.
+The compact Settings summary does not list separate personal, group, or server plan catalogs.
+
+Password changes now live under [Security → Change Password](https://github.com/Concord-Voice/Concord-Voice/wiki/Settings-%E2%80%90-Security#change-password).
 
 ## NSFW Content Access
 
-Your device checks the birthday you enter and sends signed age-eligibility results, not the date itself. Check the date before you confirm: a result under 16 disables the account and ends its sessions. Ages 16–17 cannot turn on the NSFW preference. Adults can save that preference; NSFW-marked channels are not available yet.
+Your device checks the birthday you enter and sends signed age-eligibility results, not the date itself. Check the date before you confirm. A result under 16 disables the account and ends its sessions. Ages 16–17 cannot turn on the NSFW preference. Adults can save that preference. NSFW-marked channels are not available yet.
 
 ### I'm worried about sharing my personal data, like Date of Birth
 

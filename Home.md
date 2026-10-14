@@ -1,20 +1,26 @@
 Welcome to the Concord Voice Wiki!
 
-Start with [Settings](https://github.com/Concord-Voice/Concord-Voice/wiki/Settings) for a tour of the desktop client. The six published settings guides cover [Appearance](https://github.com/Concord-Voice/Concord-Voice/wiki/Settings-%E2%80%90-Appearance), [Privacy & Security](https://github.com/Concord-Voice/Concord-Voice/wiki/Settings-%E2%80%90-Privacy-%26-Security), [Account](https://github.com/Concord-Voice/Concord-Voice/wiki/Settings-%E2%80%90-Account), [Subscriptions](https://github.com/Concord-Voice/Concord-Voice/wiki/Settings-%E2%80%90-Subscriptions), [Notifications](https://github.com/Concord-Voice/Concord-Voice/wiki/Settings-%E2%80%90-Notifications), and [Audio & Video](https://github.com/Concord-Voice/Concord-Voice/wiki/Settings-%E2%80%90-Audio-%26-Video).
+Start with [Settings](https://github.com/Concord-Voice/Concord-Voice/wiki/Settings) for a tour of the desktop client.
+Make it comfortable before your next call. Your microphone can wait its turn.
+The eight settings guides cover:
 
-Here is the working Wiki list:
+* **[Appearance](https://github.com/Concord-Voice/Concord-Voice/wiki/Settings-%E2%80%90-Appearance)** - Change colors, fonts, layout, and window behavior.
+* **[Privacy](https://github.com/Concord-Voice/Concord-Voice/wiki/Settings-%E2%80%90-Privacy)** - Choose who can contact you and see your activity.
+* **[Account](https://github.com/Concord-Voice/Concord-Voice/wiki/Settings-%E2%80%90-Account)** - Manage your profile, subscription access, and age-access preference.
+* **[Security](https://github.com/Concord-Voice/Concord-Voice/wiki/Settings-%E2%80%90-Security)** - Protect your sign-in and manage account sessions.
+* **[Notifications](https://github.com/Concord-Voice/Concord-Voice/wiki/Settings-%E2%80%90-Notifications)** - Choose when Concord Voice shows an alert or plays a sound.
+* **[Audio & Video](https://github.com/Concord-Voice/Concord-Voice/wiki/Settings-%E2%80%90-Audio-%26-Video)** - Choose devices and outgoing audio, camera, and screen-share quality.
+* **[Accessibility](https://github.com/Concord-Voice/Concord-Voice/wiki/Settings-%E2%80%90-Accessibility)** - Adjust the display, motion, and text-to-speech playback.
+* **[About & Updates](https://github.com/Concord-Voice/Concord-Voice/wiki/Settings-%E2%80%90-About-%26-Updates)** - Check versions, updates, device permissions, and legal documents.
 
-```
-TODO:
-- Self-hosting instructions
--- Requirements
--- Deployment checklist
--- Bring your own S3 (BYOS3)
-- Advanced Self-hosted section
--- Hardening and security
--- User Safety
-- Finish Client Settings sections
-- Interface walkthrough
-- Best Practices, Tips, Tricks
--- Securing your account
-```
+## What is next?
+
+The wiki still needs:
+
+* Self-hosting requirements and a deployment checklist.
+* Bring your own S3 (BYOS3) storage guidance.
+* Advanced self-hosting, hardening, and user-safety guidance.
+* An interface walkthrough and account-safety tips.
+
+The settings guides describe current controls, including features marked as planned or unavailable.
+See [Settings](https://github.com/Concord-Voice/Concord-Voice/wiki/Settings) for the menu's rollout note.

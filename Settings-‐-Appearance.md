@@ -1,5 +1,7 @@
 Appearance is where you make Concord Voice look and behave the way you like.
 
+Open **Settings → Appearance** to find these controls.
+
 ## Live Preview
 
 See how your changes will look as you choose the settings below.

@@ -8,11 +8,45 @@ Select the gear icon beside your account details at the bottom of the left sideb
 
 ## Navigation
 
-Settings guides:
+These guides describe the reorganized Settings menu. Its client rollout is pending.
+Your installed interface may still show the previous Privacy & Security and Subscriptions sections.
 
-* **[Appearance](https://github.com/Concord-Voice/Concord-Voice/wiki/Settings-%E2%80%90-Appearance)** - Change colors, fonts, sizes, and window behavior.
-* **[Privacy & Security](https://github.com/Concord-Voice/Concord-Voice/wiki/Settings-%E2%80%90-Privacy-%26-Security)** - Choose who can contact or see you, then manage account protection and sessions.
-* **[Account](https://github.com/Concord-Voice/Concord-Voice/wiki/Settings-%E2%80%90-Account)** - Customize your profile, username, password, and age-access preference.
-* **[Subscriptions](https://github.com/Concord-Voice/Concord-Voice/wiki/Settings-%E2%80%90-Subscriptions)** - Review your current plan and redeem a code.
-* **[Notifications](https://github.com/Concord-Voice/Concord-Voice/wiki/Settings-%E2%80%90-Notifications)** - Choose when the client shows an alert or plays a sound.
-* **[Audio & Video](https://github.com/Concord-Voice/Concord-Voice/wiki/Settings-%E2%80%90-Audio-%26-Video)** - Choose your microphone, camera, and outgoing audio and video quality. Advanced options include codec and bitrate controls.
+Select a main section to see its controls.
+Select a subsection beneath it to open that part of the page.
+
+| Main section | Subsections |
+| --- | --- |
+| **[Appearance](https://github.com/Concord-Voice/Concord-Voice/wiki/Settings-%E2%80%90-Appearance)** | Color Scheme, Theme, Application Font, Layout, Client Behavior |
+| **[Privacy](https://github.com/Concord-Voice/Concord-Voice/wiki/Settings-%E2%80%90-Privacy)** | Privacy Controls, Rich Presence, Activity History |
+| **[Account](https://github.com/Concord-Voice/Concord-Voice/wiki/Settings-%E2%80%90-Account)** | Profile Information, Subscription, NSFW Content Access |
+| **[Security](https://github.com/Concord-Voice/Concord-Voice/wiki/Settings-%E2%80%90-Security)** | Change Password, Multi-Factor Authentication, SSO Security, Active Sessions, Past Sessions |
+| **[Notifications](https://github.com/Concord-Voice/Concord-Voice/wiki/Settings-%E2%80%90-Notifications)** | Desktop Notifications, Sounds, Quiet Hours |
+| **[Audio & Video](https://github.com/Concord-Voice/Concord-Voice/wiki/Settings-%E2%80%90-Audio-%26-Video)** | Audio Configuration, Video Configuration |
+| **[Accessibility](https://github.com/Concord-Voice/Concord-Voice/wiki/Settings-%E2%80%90-Accessibility)** | Display, Text-to-Speech |
+| **[About & Updates](https://github.com/Concord-Voice/Concord-Voice/wiki/Settings-%E2%80%90-About-%26-Updates)** | Client Info, Update Settings, System Permissions, Developer |
+
+Activity History depends on your server's support. Its navigation entry appears when the client has an available destination.
+The [Privacy guide](https://github.com/Concord-Voice/Concord-Voice/wiki/Settings-%E2%80%90-Privacy#activity-history) explains consent, retention, and deletion.
+
+## Remembering open sections
+
+Sections start collapsed in a fresh app session. Concord Voice remembers the sections and nested details you open while using Settings.
+You can switch panes without losing those choices.
+
+After you leave Settings, the client keeps those choices for 30 minutes.
+Return within that window to restore them. You can pick up where you left off.
+The next time you leave starts a new 30-minute window.
+After 30 minutes away, or an interface reload, sections return to their collapsed defaults.
+
+Selecting a subsection still opens its destination, even after the old choices expire.
+**Expand all** and **Collapse all** apply to the current pane.
+
+## Where did that setting go?
+
+* **Subscription** is under **Account**. It shows your current access, benefits, and code redemption together.
+* **Change Password**, MFA, SSO, and sessions are under **Security**.
+* **System Permissions** is under **About & Updates**.
+* Audience choices, GIF privacy, Rich Presence, and Activity History stay under **Privacy**.
+
+The older [Privacy & Security](https://github.com/Concord-Voice/Concord-Voice/wiki/Settings-%E2%80%90-Privacy-%26-Security) page links to the separate guides.
+[Subscriptions](https://github.com/Concord-Voice/Concord-Voice/wiki/Settings-%E2%80%90-Subscriptions) links to Account.

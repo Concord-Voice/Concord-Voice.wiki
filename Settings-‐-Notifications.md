@@ -1,5 +1,8 @@
 Choose when Concord Voice gives you a nudge, a ding, or both. You can turn on every alert if you feel brave.
 
+Open **Settings → Notifications** to find these controls.
+For operating system permissions, see [About & Updates → System Permissions](https://github.com/Concord-Voice/Concord-Voice/wiki/Settings-%E2%80%90-About-%26-Updates#system-permissions).
+
 ## Desktop Notifications
 
 ### Enable Desktop Notifications
@@ -33,6 +36,8 @@ Choose how much of a message your desktop alert shows:
 * **Sender and message** - Shows who sent it and a snippet of the message. Other people who can see your screen may see the snippet too.
 * **Sender only** - Shows who sent it, without the message. Perfectly balanced, as all things should be.
 * **Hide all details** - Shows a generic New Message alert without a sender or message preview. Is it your friend or that ex? You can find out when you open the app.
+
+Default is **Sender only**.
 
 ### Pause Notifications
 
