@@ -33,7 +33,7 @@ One Font applies a single font choice throughout the app.
 * **Theme Default** follows the font bundled with your color scheme when it has one, such as Agency. Otherwise, it uses Concord Voice's standard font. This is the default choice.
 * **Concord Voice Default** uses Concord Voice's standard font in most places.
 * **System Default** uses fonts supplied by your operating system.
-* **[OpenDyslexic](https://opendyslexic.org/)**, created by [Abbie Gonzalez](https://abbiegonzalez.com/), is designed for readers with dyslexia. If it helps you, choose it here. The Accessibility setting can apply dyslexia support more broadly.
+* **[OpenDyslexic](https://opendyslexic.org/)**, created by [Abbie Gonzalez](https://abbiegonzalez.com/), is designed for readers with dyslexia. If it helps you, choose it here. [The Accessibility settings page](https://github.com/Concord-Voice/Concord-Voice/wiki/Settings-%E2%80%90-Accessibility#enable-dyslexic-support) also has an option that overrides all font choices here and can apply dyslexia support globally across the app without toggling it here.
 * **Other fonts** include Inter, Lexend, Lato, and Atkinson Hyperlegible Next. Choose what works for you.
 
 ### Font by Area
