@@ -1,26 +1,12 @@
-Welcome to the Concord Voice Wiki!
+Welcome to the Concord Voice feedback wiki!
 
-Start with [Settings](https://github.com/Concord-Voice/Concord-Voice/wiki/Settings) for a tour of the desktop client.
-Make it comfortable before your next call. Your microphone can wait its turn.
-The eight settings guides cover:
+This repository collects bug reports and feature requests from Concord Voice users.
 
-* **[Appearance](https://github.com/Concord-Voice/Concord-Voice/wiki/Settings-%E2%80%90-Appearance)** - Change colors, fonts, layout, and window behavior.
-* **[Privacy](https://github.com/Concord-Voice/Concord-Voice/wiki/Settings-%E2%80%90-Privacy)** - Choose who can contact you and see your activity.
-* **[Account](https://github.com/Concord-Voice/Concord-Voice/wiki/Settings-%E2%80%90-Account)** - Manage your profile, subscription access, and age-access preference.
-* **[Security](https://github.com/Concord-Voice/Concord-Voice/wiki/Settings-%E2%80%90-Security)** - Protect your sign-in and manage account sessions.
-* **[Notifications](https://github.com/Concord-Voice/Concord-Voice/wiki/Settings-%E2%80%90-Notifications)** - Choose when Concord Voice shows an alert or plays a sound.
-* **[Audio & Video](https://github.com/Concord-Voice/Concord-Voice/wiki/Settings-%E2%80%90-Audio-%26-Video)** - Choose devices and outgoing audio, camera, and screen-share quality.
-* **[Accessibility](https://github.com/Concord-Voice/Concord-Voice/wiki/Settings-%E2%80%90-Accessibility)** - Adjust the display, motion, and text-to-speech playback.
-* **[About & Updates](https://github.com/Concord-Voice/Concord-Voice/wiki/Settings-%E2%80%90-About-%26-Updates)** - Check versions, updates, device permissions, and legal documents.
+## Where the guides moved
 
-## What is next?
+* App help, including every Settings guide, is in the [Desktop wiki](https://github.com/Concord-Voice/Desktop/wiki).
+* Self-hosting help is in the [Self-Hosted wiki](https://github.com/Concord-Voice/Self-Hosted/wiki).
 
-The wiki still needs:
+## Send feedback
 
-* Self-hosting requirements and a deployment checklist.
-* Bring your own S3 (BYOS3) storage guidance.
-* Advanced self-hosting, hardening, and user-safety guidance.
-* An interface walkthrough and account-safety tips.
-
-The settings guides describe current controls, including features marked as planned or unavailable.
-See [Settings](https://github.com/Concord-Voice/Concord-Voice/wiki/Settings) for the menu's rollout note.
+Open an issue in this repository. Check the pinned Known Issues list first, since your problem may already be on it.
